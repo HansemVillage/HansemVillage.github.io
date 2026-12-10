@@ -1,4 +1,216 @@
 (() => {
+  // ---------- i18n Dictionary (KR / EN) ----------
+  const EN = {
+    pageTitle: "Hansem Village | 8 Min Walk to Baekseok Univ. · No Maintenance Fee Studio",
+    skip: "Skip to main content",
+    brandName: "Hansem Village",
+    navFeatures: "Highlights",
+    navOptions: "Amenities",
+    navSpaces: "Room Tour",
+    navLocation: "Location",
+    navFaq: "FAQ",
+    navContact: "Contact",
+    callBtn: "Call Us",
+    mobileNavCall: "Call 010-4515-9624",
+    heroEyebrow: "Anseo-dong, Cheonan · 8 Min Walk to Baekseok Univ. · International Students Welcome",
+    heroTitle: 'Spacious 33㎡ Student Studio,<br /><span class="highlight">0 KRW Maintenance Fee</span>',
+    heroDesc:
+      "Located right next to Bus 700 terminus in a quiet study neighborhood. <strong>Hansem Village</strong> includes free Wi-Fi, Olleh TV, and hot water with no monthly maintenance fee — pay only for your own electricity. Separate entryway & kitchen doors make it ideal for solo living or 2–3 roommates.",
+    heroCtaPrimary: "Inquire / Book a Visit",
+    heroCtaSecondary: "Explore Rooms",
+    stat1Label: "Room Size",
+    stat1Val: "33㎡ (10 pyeong) <span>2–3 roommates OK</span>",
+    stat2Label: "Maintenance Fee",
+    stat2Val: "0 KRW <span>Electricity only</span>",
+    stat3Label: "Campus Access",
+    stat3Val: "8 min walk <span>Baekseok Univ.</span>",
+    stat4Label: "Parking",
+    stat4Val: "20 spaces <span>Free parking</span>",
+    heroBadgeTitle: "Owner-Managed · Fast Repairs",
+    heroBadgeSub: "Annual / Semi-Annual · 134-4 Munam-ro",
+    featuresTitle: "6 Reasons Students & Parents Choose Hansem Village",
+    featuresSub: "No hidden monthly fees — just spacious rooms, quiet surroundings, and responsive owner management.",
+    feat1Title: "0 KRW Maintenance Fee · Free Utilities",
+    feat1Desc:
+      "High-speed internet, Olleh TV, and hot water are all free. No monthly management fee — <strong>you only pay for your metered electricity</strong>.",
+    feat2Title: "Spacious 33㎡ Layout · 2–3 Roommates OK",
+    feat2Desc:
+      "Much larger than typical studios, each unit comes with 2 study desks so you can live comfortably solo or share with 1–2 roommates.",
+    feat3Title: "Dual Sliding Partition Doors",
+    feat3Desc:
+      "Separate sliding doors for both the entryway and kitchen block cooking smells and hallway noise while keeping your room warm in winter.",
+    feat4Title: "20-Car Dedicated Parking Lot",
+    feat4Desc:
+      "Spacious private parking with covered bays right in front of the building — convenient for students with cars and visiting family.",
+    feat5Title: "Direct Owner Management · Fast Maintenance",
+    feat5Desc:
+      "Managed directly by the building owner. Lighting, plumbing, and daily maintenance issues are resolved quickly.",
+    feat6Title: "Quiet Study-Friendly Neighborhood",
+    feat6Desc:
+      "Tucked away from noisy commercial streets, offering a calm, peaceful environment to focus on exams, assignments, and rest.",
+    optionsTitle: "Fully Furnished — Move In With Just Your Luggage",
+    optionsSub: "All essential furniture and appliances are already provided to make moving effortless.",
+    optGroup1: "Living & Study Area",
+    opt1_1: "2 study desks & chairs (great for 2 roommates)",
+    opt1_2: "Large bookshelf & storage drawers",
+    opt1_3: "Large 2-door wardrobe",
+    opt1_4: "Bed",
+    opt1_5: "Flat-screen TV & stand",
+    opt1_6: "Entryway sliding door & shoe cabinet",
+    optGroup2: "Separate Kitchen & Laundry",
+    opt2_1: "Room-to-kitchen partition door (odor & noise control)",
+    opt2_2: "Private drum washing machine",
+    opt2_3: "Induction electric cooktop",
+    opt2_4: "Refrigerator & microwave",
+    opt2_5: "Water purifier",
+    opt2_6: "Sink, upper/lower cabinets & sunlit window",
+    optGroup3: "Climate, Internet & Security",
+    opt3_1: "Air conditioner",
+    opt3_2: "Off-peak electric heating & individual thermostat",
+    opt3_3: "Individual electric meter (pay only what you use)",
+    opt3_4: "Free Internet, Olleh TV & hot water",
+    opt3_5: "Digital door lock",
+    opt3_6: "Private bathroom with ventilation window",
+    leaseTitle: "Lease Terms & Pricing",
+    leaseDesc:
+      "Both <strong>1-year (annual)</strong> and <strong>6-month (semi-annual)</strong> leases are available. Rent varies by room and occupancy, and <strong>maintenance fee, internet, TV, and hot water are free</strong>.",
+    leaseTag1: "1-Year / 6-Month Lease",
+    leaseTag2: "0 KRW Maintenance Fee",
+    leaseTag3: "2–3 Roommates OK",
+    spacesTitle: "Room Tour by Space",
+    spacesSub: "Take a closer look at each area and its practical features. Click any photo to enlarge.",
+    zoomChip: "Zoom",
+    sp1Badge: "01 · Main Room & Study Area",
+    sp1Title: "Spacious 33㎡ Room — Comfortable Solo or With Roommates",
+    sp1Desc:
+      "Far roomier than standard studios, equipped with 2 study desks and chairs so you have plenty of space for studying, relaxing, or sharing with 1–2 friends.",
+    sp1Pt1: "2 desks & 2 chairs included",
+    sp1Pt2: "Flat-screen TV, free Wi-Fi & Olleh TV",
+    sp1Pt3: "Individual heating thermostat",
+    sp2Badge: "02 · Wardrobe & Bookshelf",
+    sp2Title: "Generous Built-In Storage for All Your Belongings",
+    sp2Desc:
+      "A large 2-door wardrobe, tall bookshelf, and wide drawer desk line one wall cleanly — plenty of room for winter coats, textbooks, and daily essentials.",
+    sp2Pt1: "Large 2-door wardrobe for seasonal clothing",
+    sp2Pt2: "Tall bookshelf for textbooks & supplies",
+    sp2Pt3: "Wide desk with built-in storage drawers",
+    sp3Badge: "03 · Entryway & Security",
+    sp3Title: "Separate Entryway Door for Noise & Heat Insulation",
+    sp3Desc:
+      "A dedicated sliding partition separates the entryway from the main room, blocking hallway footsteps and winter drafts. Includes a keyless digital door lock and shoe cabinet.",
+    sp3Pt1: "Entryway sliding door for sound & thermal insulation",
+    sp3Pt2: "Keyless digital door lock",
+    sp3Pt3: "Dedicated shoe cabinet",
+    sp4Badge: "04 · Separate Kitchen & Laundry",
+    sp4Title: "Partitioned Kitchen & Laundry — No Cooking Odors",
+    sp4Desc:
+      "A glass sliding door separates the kitchen from your sleeping area so cooking smells stay out. Comes fully equipped with a private drum washer, induction stove, fridge, microwave, and drying rack.",
+    sp4Pt1: "Sliding door blocks cooking smells & washer noise",
+    sp4Pt2: "Private drum washer, induction stove, fridge & microwave",
+    sp4Pt3: "Bright large window & wall-mounted drying rack",
+    sp5Badge: "05 · Private Bathroom",
+    sp5Title: "Clean Private Bathroom With Ventilation Window",
+    sp5Desc:
+      "Features an exterior window for quick ventilation after showers to prevent humidity. Hot water is completely free year-round.",
+    sp5Pt1: "Exterior ventilation window for fast drying",
+    sp5Pt2: "Free hot water (0 KRW maintenance fee)",
+    sp5Pt3: "Private shower, sink & mirror",
+    locTitle: "Location & Nearby Universities",
+    locSub: "8 minutes on foot from Baekseok University and right beside the Bus 700 terminus.",
+    mapBarText: "134-4 Munam-ro, Dongnam-gu, Cheonan (97 Anseo-dong) · 8 min walk to Baekseok Univ.",
+    naverMapShort: "Naver Map",
+    kakaoMapShort: "Kakao Map",
+    addrLabel: "Address (Road / Lot)",
+    addrText: "134-4 Munam-ro, Dongnam-gu, Cheonan-si, Chungnam (97 Anseo-dong)",
+    copyAddrBtn: "Copy Address",
+    dir1Label: "Baekseok Univ.",
+    dir1Val: "About 8 min walk above Baekseok University, right next to Hansol-Dusol Studio",
+    dir2Label: "By Bus",
+    dir2Val: "Get off at <strong>Bus 700 Terminus</strong> (Anseo-dong), immediately on your right",
+    dir3Label: "Nearby Campuses",
+    dir3Val: "Baekseok Univ. · Dankook Univ. (Cheonan) · Hoseo Univ. · Sangmyung Univ.",
+    dir4Label: "Parking",
+    dir4Val: "20-car private parking lot in front of the building (free for residents & visitors)",
+    naverMapBtn: "Open in Naver Map",
+    kakaoMapBtn: "Open in Kakao Map",
+    routeBadge: "Anseo-dong University District",
+    routeTitle: "Right Next to Bus 700 Terminus,<br />Easy Daily Commute",
+    step1Title: "Hansem Village",
+    step1Sub: "134-4 Munam-ro (97 Anseo-dong)",
+    step2Title: "Bus 700 Terminus",
+    step2Sub: "1 min walk · Direct to downtown Cheonan & Station",
+    step3Title: "Baekseok University",
+    step3Sub: "About 8 min walk",
+    step4Title: "Dankook · Hoseo · Sangmyung Univ.",
+    step4Sub: "Easy access by bus or car in Anseo-dong",
+    campusNote: "Call or text before visiting — the owner will guide your parking and show you available rooms.",
+    faqTitle: "Frequently Asked Questions",
+    faqSub: "Quick answers for students attending Baekseok, Dankook, Hoseo, and Sangmyung universities.",
+    faq1Q: "How far is it from Baekseok, Dankook, Hoseo, and Sangmyung Universities?",
+    faq1A:
+      "It is an <strong>8-minute walk from Baekseok University</strong> (right next to Hansol-Dusol Studio). With the <strong>Bus 700 terminus</strong> just 1 minute away, commuting to <strong>Dankook, Hoseo, and Sangmyung Universities (Cheonan)</strong> and downtown is very convenient.",
+    faq2Q: "What are the monthly maintenance fees and utility bills?",
+    faq2A:
+      "There is <strong>0 KRW monthly maintenance fee</strong> — internet, Olleh TV, and hot water are all free. You only pay for your own electricity based on your individual meter.",
+    faq3Q: "Can 2 or 3 friends live together as roommates?",
+    faq3A:
+      "Yes! Each room is a spacious <strong>33㎡ (10 pyeong)</strong> with 2 study desks included, making it comfortable for 1 person or 2–3 roommates.",
+    faq4Q: "Is parking available?",
+    faq4A:
+      "Yes, there is a free private parking lot right in front of the building with space for <strong>up to 20 cars</strong>.",
+    faq5Q: "What lease terms are available and how do I schedule a visit?",
+    faq5A:
+      "Both <strong>1-year</strong> and <strong>6-month</strong> leases are available. Contact the owner directly at <a href=\"tel:010-4515-9624\">010-4515-9624</a> or <a href=\"tel:010-6427-7765\">010-6427-7765</a> by phone or SMS to check room availability.",
+    contactTitle: "Room Inquiry & Visit",
+    contactSub: "Direct owner consultation. Call or send an SMS anytime — international students are welcome!",
+    phoneLabel1: "Owner Direct Contact 1",
+    phoneLabel2: "Owner Direct Contact 2",
+    callAction: "Call Now",
+    smsAction: "Send SMS",
+    smsHelperTitle: "Quick SMS Builder (Auto-Translated to Korean)",
+    smsHelperDesc: "Select your preferences below — your SMS will include Korean so the owner can reply right away.",
+    smsLeaseLabel: "Preferred Lease Term",
+    optLeaseYear: "1-Year Lease (년세)",
+    optLeaseHalf: "6-Month Lease (반년세)",
+    optLeaseUndecided: "Undecided / Discuss",
+    smsResLabel: "Number of Residents",
+    optRes1: "1 Person",
+    optRes2: "2 People (Roommates)",
+    optRes3: "3 People (Roommates)",
+    smsMoveLabel: "Preferred Move-in Timing",
+    smsMovePlaceholder: "e.g., Before Spring semester / Late Feb",
+    smsPreviewLabel: "Message Preview (KR + EN)",
+    smsSendBtn: "Open SMS App",
+    smsCopyBtn: "Copy Message",
+    footerAddr: "134-4 Munam-ro, Dongnam-gu, Cheonan (97 Anseo-dong) · 8 min walk to Baekseok Univ.",
+    footerKeywords: "Baekseok Univ. Studio · Dankook · Hoseo · Sangmyung · Cheonan Anseo-dong Student Housing",
+    footerContactLabel: "Contact",
+    stickyCall: "Call Owner",
+    stickySms: "SMS / Inquiry",
+    toastAddrCopied: "Address copied to clipboard.",
+    toastSmsCopied: "Inquiry message copied.",
+  };
+
+  // Capture original Korean strings from DOM on load
+  const KO = {
+    pageTitle: document.title,
+    smsMovePlaceholder: document.getElementById("move-in")?.placeholder || "예: 1학기 개강 전 / 2월 말",
+    toastAddrCopied: "주소가 복사되었습니다.",
+    toastSmsCopied: "문의 문구가 복사되었습니다.",
+  };
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.dataset.i18n;
+    if (!(key in KO)) KO[key] = el.textContent;
+  });
+
+  document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+    const key = el.dataset.i18nHtml;
+    if (!(key in KO)) KO[key] = el.innerHTML;
+  });
+
+  let currentLang = "ko";
+
   // ---------- Toast Helper ----------
   const toastEl = document.getElementById("toast");
   let toastTimer = null;
@@ -49,25 +261,6 @@
     });
   }
 
-  // ---------- Gallery Filtering ----------
-  const filterBtns = document.querySelectorAll(".filter-btn");
-  const galleryItems = Array.from(document.querySelectorAll(".gallery-item"));
-
-  filterBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const filter = btn.dataset.filter;
-      filterBtns.forEach((b) => {
-        b.classList.toggle("active", b === btn);
-        b.setAttribute("aria-selected", String(b === btn));
-      });
-
-      galleryItems.forEach((item) => {
-        const match = filter === "all" || item.dataset.category === filter;
-        item.hidden = !match;
-      });
-    });
-  });
-
   // ---------- Lightbox ----------
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightbox-img");
@@ -87,9 +280,13 @@
     if (!visibleTriggers.length) return;
     currentIndex = (index + visibleTriggers.length) % visibleTriggers.length;
     const trigger = visibleTriggers[currentIndex];
+    const caption =
+      currentLang === "en" && trigger.dataset.captionEn
+        ? trigger.dataset.captionEn
+        : trigger.dataset.caption || "";
     lightboxImg.src = trigger.dataset.full || "";
-    lightboxImg.alt = trigger.dataset.caption || "한샘빌리지 사진";
-    lightboxCaption.textContent = trigger.dataset.caption || "";
+    lightboxImg.alt = caption || "한샘빌리지 사진";
+    lightboxCaption.textContent = caption;
   }
 
   function openLightbox(trigger) {
@@ -132,7 +329,8 @@
   const copyAddressBtn = document.getElementById("copy-address-btn");
   if (copyAddressBtn) {
     copyAddressBtn.addEventListener("click", () => {
-      copyText("충남 천안시 동남구 문암로 134-4 (안서동 97번지)", "주소가 복사되었습니다.");
+      const dict = currentLang === "en" ? EN : KO;
+      copyText("충남 천안시 동남구 문암로 134-4 (안서동 97번지)", dict.toastAddrCopied);
     });
   }
 
@@ -147,7 +345,15 @@
   function buildSmsText() {
     const lease = leaseSelect ? leaseSelect.value : "년세";
     const residents = residentsSelect ? residentsSelect.value : "1명";
-    const moveIn = moveInInput && moveInInput.value.trim() ? moveInInput.value.trim() : "협의 희망";
+    const moveInRaw = moveInInput && moveInInput.value.trim() ? moveInInput.value.trim() : "";
+
+    if (currentLang === "en") {
+      const moveInKr = moveInRaw || "협의 희망";
+      const moveInEn = moveInRaw || "Flexible";
+      return `[EN 문의] 안녕하세요, 외국인 유학생입니다. 한샘빌리지 홈페이지 보고 문의드립니다. (${lease} / ${residents} / 입주 희망: ${moveInKr}) 공실 및 방문 가능 시간 문의드립니다.\n(Hi, I'm an international student inquiring about Hansem Village. Move-in: ${moveInEn})`;
+    }
+
+    const moveIn = moveInRaw || "협의 희망";
     return `안녕하세요, 한샘빌리지 홈페이지 보고 문의드립니다. (${lease} / ${residents} 거주 예정 / 입주 희망 시기: ${moveIn}) 공실 여부와 방문 상담 가능 시간 문의드립니다.`;
   }
 
@@ -169,9 +375,71 @@
 
   if (smsCopyBtn) {
     smsCopyBtn.addEventListener("click", () => {
-      copyText(buildSmsText(), "문의 문구가 복사되었습니다.");
+      const dict = currentLang === "en" ? EN : KO;
+      copyText(buildSmsText(), dict.toastSmsCopied);
     });
   }
 
-  updateSmsPreview();
+  // ---------- Language Switcher ----------
+  const langBtns = document.querySelectorAll(".lang-btn");
+
+  function applyLanguage(lang, persist = true) {
+    currentLang = lang === "en" ? "en" : "ko";
+    const dict = currentLang === "en" ? EN : KO;
+
+    document.documentElement.lang = currentLang;
+    document.title = dict.pageTitle;
+
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.dataset.i18n;
+      if (dict[key] !== undefined) el.textContent = dict[key];
+    });
+
+    document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+      const key = el.dataset.i18nHtml;
+      if (dict[key] !== undefined) el.innerHTML = dict[key];
+    });
+
+    if (moveInInput) {
+      moveInInput.placeholder = dict.smsMovePlaceholder;
+    }
+
+    langBtns.forEach((btn) => {
+      const active = btn.dataset.lang === currentLang;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+
+    updateSmsPreview();
+
+    if (persist) {
+      try {
+        localStorage.setItem("hansem_lang", currentLang);
+      } catch {
+        // ignore storage errors
+      }
+    }
+  }
+
+  langBtns.forEach((btn) => {
+    btn.addEventListener("click", () => applyLanguage(btn.dataset.lang, true));
+  });
+
+  // Initial language detection: URL ?lang=en -> saved localStorage -> default ko
+  const params = new URLSearchParams(window.location.search);
+  const urlLang = params.get("lang");
+  let savedLang = null;
+  try {
+    savedLang = localStorage.getItem("hansem_lang");
+  } catch {
+    // ignore storage errors
+  }
+
+  if (urlLang === "en" || urlLang === "ko") {
+    applyLanguage(urlLang, false);
+  } else if (savedLang === "en") {
+    applyLanguage("en", false);
+  } else {
+    updateSmsPreview();
+  }
 })();

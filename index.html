@@ -10,11 +10,13 @@
   />
   <meta
     name="keywords"
-    content="한샘빌리지, 백석대 원룸, 백석대학교 자취방, 단국대 천안 원룸, 단국대 자취방, 호서대 천안 원룸, 상명대 천안 원룸, 천안 안서동 원룸, 안서동 자취방, 문암로 134-4, 700번 버스 종점 원룸, 천안 관리비 없는 원룸, 백석대 풀옵션 원룸, 천안 10평대 원룸, 천안 대학가 원룸"
+    content="한샘빌리지, 백석대 원룸, 백석대학교 자취방, 단국대 천안 원룸, 단국대 자취방, 호서대 천안 원룸, 상명대 천안 원룸, 천안 안서동 원룸, 안서동 자취방, 문암로 134-4, 700번 버스 종점 원룸, 천안 관리비 없는 원룸, 백석대 풀옵션 원룸, 천안 10평대 원룸, 천안 대학가 원룸, Baekseok University studio, Cheonan student housing, Hansem Village"
   />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#1677ff" />
   <link rel="canonical" href="https://hansemvillage.github.io/" />
+  <link rel="alternate" hreflang="ko" href="https://hansemvillage.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://hansemvillage.github.io/?lang=en" />
   <link
     rel="icon"
     type="image/svg+xml"
@@ -24,6 +26,7 @@
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:site_name" content="한샘빌리지" />
   <meta property="og:url" content="https://hansemvillage.github.io/" />
   <meta property="og:title" content="한샘빌리지 | 백석대·단국대·호서대·상명대 안서동 10평대 원룸" />
@@ -138,7 +141,8 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a href="#main-content" class="skip-link">본문 바로가기</a>
+  <a href="#main-content" class="skip-link" data-i18n="skip">본문 바로가기</a>
+
   <!-- Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
@@ -150,26 +154,31 @@
           </svg>
         </span>
         <span class="brand-text">
-          <strong>한샘빌리지</strong>
+          <strong data-i18n="brandName">한샘빌리지</strong>
           <span>HANSEM VILLAGE</span>
         </span>
       </a>
 
       <nav class="main-nav" aria-label="주요 메뉴">
-        <a href="#features">특장점</a>
-        <a href="#options">풀옵션</a>
-        <a href="#gallery">공간 소개</a>
-        <a href="#location">위치·교통</a>
-        <a href="#faq">자주 묻는 질문</a>
-        <a href="#contact">입주 문의</a>
+        <a href="#features" data-i18n="navFeatures">특장점</a>
+        <a href="#options" data-i18n="navOptions">풀옵션</a>
+        <a href="#gallery" data-i18n="navSpaces">공간 소개</a>
+        <a href="#location" data-i18n="navLocation">위치·교통</a>
+        <a href="#faq" data-i18n="navFaq">자주 묻는 질문</a>
+        <a href="#contact" data-i18n="navContact">입주 문의</a>
       </nav>
 
       <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="언어 선택 / Language">
+          <button type="button" class="lang-btn active" data-lang="ko" aria-pressed="true">KR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
         <a href="tel:010-4515-9624" class="btn btn-primary btn-sm">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
           </svg>
-          전화 문의
+          <span data-i18n="callBtn">전화 문의</span>
         </a>
         <button
           type="button"
@@ -187,13 +196,13 @@
 
     <!-- Mobile Navigation Drawer -->
     <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴" hidden>
-      <a href="#features">특장점</a>
-      <a href="#options">풀옵션</a>
-      <a href="#gallery">공간 소개</a>
-      <a href="#location">위치·교통</a>
-      <a href="#faq">자주 묻는 질문</a>
-      <a href="#contact">입주 문의</a>
-      <a href="tel:010-4515-9624" class="mobile-nav-call">010-4515-9624 전화 걸기</a>
+      <a href="#features" data-i18n="navFeatures">특장점</a>
+      <a href="#options" data-i18n="navOptions">풀옵션</a>
+      <a href="#gallery" data-i18n="navSpaces">공간 소개</a>
+      <a href="#location" data-i18n="navLocation">위치·교통</a>
+      <a href="#faq" data-i18n="navFaq">자주 묻는 질문</a>
+      <a href="#contact" data-i18n="navContact">입주 문의</a>
+      <a href="tel:010-4515-9624" class="mobile-nav-call" data-i18n="mobileNavCall">010-4515-9624 전화 걸기</a>
     </nav>
   </header>
 
@@ -204,39 +213,39 @@
         <div class="hero-content">
           <div class="eyebrow">
             <span class="dot" aria-hidden="true"></span>
-            충남 천안시 안서동 · 백석대학교 도보 8분
+            <span data-i18n="heroEyebrow">충남 천안시 안서동 · 백석대학교 도보 8분</span>
           </div>
-          <h1>
+          <h1 data-i18n-html="heroTitle">
             관리비 걱정 없이 넓게 쓰는,<br />
             <span class="highlight">백석대 도보 8분 10평대 원룸</span>
           </h1>
-          <p class="hero-desc">
+          <p class="hero-desc" data-i18n-html="heroDesc">
             700번 버스 종점 바로 옆, 조용하게 공부하고 쉬기 좋은 자취방
             <strong>한샘빌리지</strong>입니다. 별도 관리비 없이 인터넷·올레TV·온수가 모두 무료이며,
             현관과 주방 중문 분리형 구조라 혼자 넓게 쓰거나 친구와 2~3인 룸메이트로 지내기에도 딱 좋습니다.
           </p>
 
           <div class="hero-cta">
-            <a href="#contact" class="btn btn-primary btn-lg">입주 · 방문 문의하기</a>
-            <a href="#gallery" class="btn btn-outline btn-lg">내부 사진 둘러보기</a>
+            <a href="#contact" class="btn btn-primary btn-lg" data-i18n="heroCtaPrimary">입주 · 방문 문의하기</a>
+            <a href="#gallery" class="btn btn-outline btn-lg" data-i18n="heroCtaSecondary">내부 사진 둘러보기</a>
           </div>
 
           <dl class="hero-stats" aria-label="한샘빌리지 핵심 요약">
             <div class="stat-item">
-              <dt>전용 공간</dt>
-              <dd>10평대 <span>2~3인 가능</span></dd>
+              <dt data-i18n="stat1Label">전용 공간</dt>
+              <dd data-i18n-html="stat1Val">10평대 <span>2~3인 가능</span></dd>
             </div>
             <div class="stat-item">
-              <dt>월 관리비</dt>
-              <dd>0원 <span>전기세만 납부</span></dd>
+              <dt data-i18n="stat2Label">월 관리비</dt>
+              <dd data-i18n-html="stat2Val">0원 <span>전기세만 납부</span></dd>
             </div>
             <div class="stat-item">
-              <dt>캠퍼스 거리</dt>
-              <dd>도보 8분 <span>백석대 인근</span></dd>
+              <dt data-i18n="stat3Label">캠퍼스 거리</dt>
+              <dd data-i18n-html="stat3Val">도보 8분 <span>백석대 인근</span></dd>
             </div>
             <div class="stat-item">
-              <dt>전용 주차장</dt>
-              <dd>20대 <span>차량보유 환영</span></dd>
+              <dt data-i18n="stat4Label">전용 주차장</dt>
+              <dd data-i18n-html="stat4Val">20대 <span>차량보유 환영</span></dd>
             </div>
           </dl>
         </div>
@@ -252,8 +261,8 @@
               decoding="async"
             />
             <figcaption class="hero-badge">
-              <div class="hero-badge-title">주인 직접 관리 · 신속한 AS</div>
-              <div class="hero-badge-sub">년세 / 반년세 · 안서동 97번지</div>
+              <div class="hero-badge-title" data-i18n="heroBadgeTitle">주인 직접 관리 · 신속한 AS</div>
+              <div class="hero-badge-sub" data-i18n="heroBadgeSub">년세 / 반년세 · 안서동 97번지</div>
             </figcaption>
           </figure>
         </div>
@@ -265,8 +274,8 @@
       <div class="container">
         <div class="section-head">
           <p class="section-kicker">WHY HANSEM VILLAGE</p>
-          <h2>학생과 학부모 모두가 안심하는 6가지 이유</h2>
-          <p class="section-sub">
+          <h2 data-i18n="featuresTitle">학생과 학부모 모두가 안심하는 6가지 이유</h2>
+          <p class="section-sub" data-i18n="featuresSub">
             불필요한 고정비 부담은 줄이고, 공부와 휴식에 꼭 필요한 공간과 관리 품질에 집중했습니다.
           </p>
         </div>
@@ -279,8 +288,8 @@
                 <path d="M9 12h6M12 8v8"/>
               </svg>
             </div>
-            <h3>관리비 없음 · 모든 사용료 무료</h3>
-            <p>
+            <h3 data-i18n="feat1Title">관리비 없음 · 모든 사용료 무료</h3>
+            <p data-i18n-html="feat1Desc">
               인터넷, 올레TV, 온수 사용료가 모두 무료입니다. 별도의 관리비 없이
               <strong>개별 계량기로 본인이 사용한 전기요금만</strong> 투명하게 납부합니다.
             </p>
@@ -293,8 +302,8 @@
                 <path d="M9 4v16M3 11h6"/>
               </svg>
             </div>
-            <h3>10평대 넉넉한 공간 · 2~3인 거주</h3>
-            <p>
+            <h3 data-i18n="feat2Title">10평대 넉넉한 공간 · 2~3인 거주</h3>
+            <p data-i18n="feat2Desc">
               답답한 일반 원룸과 달리 약 10평대의 여유로운 크기로 책상 2개가 기본 배치되어 있어
               혼자 넓게 쓰거나 친구와 2~3인이 함께 생활하기에도 충분합니다.
             </p>
@@ -307,8 +316,8 @@
                 <path d="M12 3v18M9 12h.01M15 12h.01"/>
               </svg>
             </div>
-            <h3>현관 · 주방 이중 중문 분리형</h3>
-            <p>
+            <h3 data-i18n="feat3Title">현관 · 주방 이중 중문 분리형</h3>
+            <p data-i18n="feat3Desc">
               현관과 방 사이, 방과 주방 사이에 각각 중문이 설치되어 있어 요리 냄새와 외부 소음을
               효과적으로 막아주고 겨울철 난방 보온력도 뛰어납니다.
             </p>
@@ -322,8 +331,8 @@
                 <circle cx="16" cy="17" r="1.5"/>
               </svg>
             </div>
-            <h3>차량 20대 전용 주차장 완비</h3>
-            <p>
+            <h3 data-i18n="feat4Title">차량 20대 전용 주차장 완비</h3>
+            <p data-i18n="feat4Desc">
               건물 앞 넓은 전용 주차 공간과 캐노피 주차 시설이 완비되어 있어
               차량을 보유한 학생이나 부모님 방문 시에도 주차 걱정이 없습니다.
             </p>
@@ -335,8 +344,8 @@
                 <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 0 0 5.4-5.4l-2.1 2.1-2-2 2.1-2.1z"/>
               </svg>
             </div>
-            <h3>주인 직접 관리 · 신속한 AS</h3>
-            <p>
+            <h3 data-i18n="feat5Title">주인 직접 관리 · 신속한 AS</h3>
+            <p data-i18n="feat5Desc">
               건물주가 직접 상시 관리하여 안전하고 깔끔합니다. 형광등 교체, 하수구 점검 등
               생활 중 발생하는 불편 사항을 빠르게 조치해 드립니다.
             </p>
@@ -348,8 +357,8 @@
                 <path d="M12 3L5 14h5l-3 7h10l-3-7h5L12 3z"/>
               </svg>
             </div>
-            <h3>조용하고 공부하기 좋은 동네</h3>
-            <p>
+            <h3 data-i18n="feat6Title">조용하고 공부하기 좋은 동네</h3>
+            <p data-i18n="feat6Desc">
               번잡한 상가 소음에서 살짝 떨어져 있어 밤에도 조용합니다.
               시험 기간이나 과제할 때 방해받지 않고 집중하기 좋은 자취 환경입니다.
             </p>
@@ -363,8 +372,8 @@
       <div class="container">
         <div class="section-head">
           <p class="section-kicker">FULL OPTIONS &amp; LEASE</p>
-          <h2>몸만 들어와도 바로 생활할 수 있는 풀옵션</h2>
-          <p class="section-sub">
+          <h2 data-i18n="optionsTitle">몸만 들어와도 바로 생활할 수 있는 풀옵션</h2>
+          <p class="section-sub" data-i18n="optionsSub">
             필수 가전과 가구가 모두 구비되어 있어 이사 부담을 크게 덜어드립니다.
           </p>
         </div>
@@ -373,61 +382,61 @@
           <div class="option-group">
             <div class="option-group-header">
               <span class="option-num">01</span>
-              <h3>생활 · 학습 공간</h3>
+              <h3 data-i18n="optGroup1">생활 · 학습 공간</h3>
             </div>
             <ul class="option-list">
-              <li>책상 2개 및 의자 (2인 동시 학습 가능)</li>
-              <li>대형 책장 &amp; 서랍 수납장</li>
-              <li>옷장 및 수납 공간</li>
-              <li>침대</li>
-              <li>평면 TV &amp; TV 받침대</li>
-              <li>현관 중문 &amp; 신발장</li>
+              <li data-i18n="opt1_1">책상 2개 및 의자 (2인 동시 학습 가능)</li>
+              <li data-i18n="opt1_2">대형 책장 &amp; 서랍 수납장</li>
+              <li data-i18n="opt1_3">옷장 및 수납 공간</li>
+              <li data-i18n="opt1_4">침대</li>
+              <li data-i18n="opt1_5">평면 TV &amp; TV 받침대</li>
+              <li data-i18n="opt1_6">현관 중문 &amp; 신발장</li>
             </ul>
           </div>
 
           <div class="option-group">
             <div class="option-group-header">
               <span class="option-num">02</span>
-              <h3>분리형 주방 · 세탁실</h3>
+              <h3 data-i18n="optGroup2">분리형 주방 · 세탁실</h3>
             </div>
             <ul class="option-list">
-              <li>방~주방 분리 중문 (냄새·소음 차단)</li>
-              <li>개별 드럼세탁기</li>
-              <li>인덕션 (전기렌지)</li>
-              <li>냉장고 &amp; 전자레인지</li>
-              <li>정수기</li>
-              <li>싱크대, 상·하부 수납장, 채광창</li>
+              <li data-i18n="opt2_1">방~주방 분리 중문 (냄새·소음 차단)</li>
+              <li data-i18n="opt2_2">개별 드럼세탁기</li>
+              <li data-i18n="opt2_3">인덕션 (전기렌지)</li>
+              <li data-i18n="opt2_4">냉장고 &amp; 전자레인지</li>
+              <li data-i18n="opt2_5">정수기</li>
+              <li data-i18n="opt2_6">싱크대, 상·하부 수납장, 채광창</li>
             </ul>
           </div>
 
           <div class="option-group">
             <div class="option-group-header">
               <span class="option-num">03</span>
-              <h3>냉난방 · 통신 · 보안</h3>
+              <h3 data-i18n="optGroup3">냉난방 · 통신 · 보안</h3>
             </div>
             <ul class="option-list">
-              <li>에어컨</li>
-              <li>심야전기난방 &amp; 개별 온도조절기</li>
-              <li>개별 전기 계량기 (사용량만큼 납부)</li>
-              <li>인터넷 · 올레TV · 온수 무료 제공</li>
-              <li>현관 디지털 도어락</li>
-              <li>환기창이 있는 독립 화장실·샤워실</li>
+              <li data-i18n="opt3_1">에어컨</li>
+              <li data-i18n="opt3_2">심야전기난방 &amp; 개별 온도조절기</li>
+              <li data-i18n="opt3_3">개별 전기 계량기 (사용량만큼 납부)</li>
+              <li data-i18n="opt3_4">인터넷 · 올레TV · 온수 무료 제공</li>
+              <li data-i18n="opt3_5">현관 디지털 도어락</li>
+              <li data-i18n="opt3_6">환기창이 있는 독립 화장실·샤워실</li>
             </ul>
           </div>
         </div>
 
         <div class="lease-banner">
           <div class="lease-banner-content">
-            <h3>계약 및 비용 안내</h3>
-            <p>
+            <h3 data-i18n="leaseTitle">계약 및 비용 안내</h3>
+            <p data-i18n-html="leaseDesc">
               <strong>년세</strong> 및 <strong>반년세</strong> 모두 상담 가능합니다.
               임대료는 호실 및 입주 인원에 따라 안내해 드리며, <strong>관리비·인터넷·TV·온수는 무료</strong>입니다.
             </p>
           </div>
           <div class="lease-tags" aria-label="계약 특징">
-            <span>년세 / 반년세</span>
-            <span>관리비 0원</span>
-            <span>2~3인 거주 가능</span>
+            <span data-i18n="leaseTag1">년세 / 반년세</span>
+            <span data-i18n="leaseTag2">관리비 0원</span>
+            <span data-i18n="leaseTag3">2~3인 거주 가능</span>
           </div>
         </div>
       </div>
@@ -438,8 +447,8 @@
       <div class="container">
         <div class="section-head">
           <p class="section-kicker">ROOM TOUR</p>
-          <h2>공간별로 자세히 보는 한샘빌리지</h2>
-          <p class="section-sub">
+          <h2 data-i18n="spacesTitle">공간별로 자세히 보는 한샘빌리지</h2>
+          <p class="section-sub" data-i18n="spacesSub">
             각 공간의 실제 사진과 생활할 때 체감되는 장점을 정리했습니다. 사진을 누르면 크게 볼 수 있습니다.
           </p>
         </div>
@@ -453,26 +462,28 @@
                 class="gallery-trigger space-photo-btn"
                 data-full="assets/images/2017-01_room-desk.jpg"
                 data-caption="2인 거주에도 넉넉한 책상 2개, TV, 개별 온도조절기"
+                data-caption-en="Spacious 33㎡ room with 2 desks, TV, and individual heating thermostat"
               >
                 <img
                   src="assets/images/2017-01_room-desk.jpg"
                   alt="책상 2개와 의자, TV, 온도조절기가 배치된 방 내부"
                   loading="lazy"
+                  decoding="async"
                 />
-                <span class="zoom-chip">크게 보기</span>
+                <span class="zoom-chip" data-i18n="zoomChip">크게 보기</span>
               </button>
             </div>
             <div class="space-body">
-              <span class="space-badge">01 · 방 내부 &amp; 학습 공간</span>
-              <h3>혼자 넓게, 친구와 둘이서도 넉넉한 10평대 방</h3>
-              <p>
+              <span class="space-badge" data-i18n="sp1Badge">01 · 방 내부 &amp; 학습 공간</span>
+              <h3 data-i18n="sp1Title">혼자 넓게, 친구와 둘이서도 넉넉한 10평대 방</h3>
+              <p data-i18n="sp1Desc">
                 답답한 일반 원룸이 아니라 약 10평대의 여유로운 구조입니다. 책상과 의자가 2개 기본 배치되어 있어
                 과제나 시험 공부하기 편하고, 룸메이트와 2~3인이 함께 지내도 동선이 겹치지 않습니다.
               </p>
               <ul class="space-points">
-                <li>책상 2개 · 의자 2개 기본 배치</li>
-                <li>평면 TV · 무료 인터넷 &amp; 올레TV 제공</li>
-                <li>심야전기난방 개별 온도조절기 설치</li>
+                <li data-i18n="sp1Pt1">책상 2개 · 의자 2개 기본 배치</li>
+                <li data-i18n="sp1Pt2">평면 TV · 무료 인터넷 &amp; 올레TV 제공</li>
+                <li data-i18n="sp1Pt3">심야전기난방 개별 온도조절기 설치</li>
               </ul>
             </div>
           </article>
@@ -485,26 +496,28 @@
                 class="gallery-trigger space-photo-btn"
                 data-full="assets/images/2017-02_closet.jpg"
                 data-caption="수납이 넉넉한 옷장, 책장, 서랍 책상 구성"
+                data-caption-en="Large 2-door wardrobe, tall bookshelf, and wide desk with drawers"
               >
                 <img
                   src="assets/images/2017-02_closet.jpg"
                   alt="옷장과 책장, 서랍 책상이 배치된 방 내부"
                   loading="lazy"
+                  decoding="async"
                 />
-                <span class="zoom-chip">크게 보기</span>
+                <span class="zoom-chip" data-i18n="zoomChip">크게 보기</span>
               </button>
             </div>
             <div class="space-body">
-              <span class="space-badge">02 · 옷장 &amp; 책장 수납</span>
-              <h3>짐이 많아도 깔끔하게 정리되는 넉넉한 수납</h3>
-              <p>
+              <span class="space-badge" data-i18n="sp2Badge">02 · 옷장 &amp; 책장 수납</span>
+              <h3 data-i18n="sp2Title">짐이 많아도 깔끔하게 정리되는 넉넉한 수납</h3>
+              <p data-i18n="sp2Desc">
                 대형 2도어 옷장과 높은 책장, 서랍형 책상이 한 벽면에 깔끔하게 맞춰져 있습니다.
                 계절 옷부터 전공 서적, 자취 생활용품까지 별도 수납장을 사지 않아도 여유 있게 들어갑니다.
               </p>
               <ul class="space-points">
-                <li>겨울 외투까지 넉넉한 대형 2도어 옷장</li>
-                <li>전공 교재와 소품을 정리하기 좋은 높은 책장</li>
-                <li>서랍장 일체형 와이드 책상</li>
+                <li data-i18n="sp2Pt1">겨울 외투까지 넉넉한 대형 2도어 옷장</li>
+                <li data-i18n="sp2Pt2">전공 교재와 소품을 정리하기 좋은 높은 책장</li>
+                <li data-i18n="sp2Pt3">서랍장 일체형 와이드 책상</li>
               </ul>
             </div>
           </article>
@@ -517,26 +530,28 @@
                 class="gallery-trigger space-photo-btn"
                 data-full="assets/images/2017-05_entry.jpg"
                 data-caption="디지털 도어락과 신발장이 설치된 독립 현관 중문"
+                data-caption-en="Separate entryway sliding door with digital door lock and shoe cabinet"
               >
                 <img
                   src="assets/images/2017-05_entry.jpg"
                   alt="디지털 도어락과 신발장이 보이는 현관 중문"
                   loading="lazy"
+                  decoding="async"
                 />
-                <span class="zoom-chip">크게 보기</span>
+                <span class="zoom-chip" data-i18n="zoomChip">크게 보기</span>
               </button>
             </div>
             <div class="space-body">
-              <span class="space-badge">03 · 현관 중문 &amp; 보안</span>
-              <h3>복도 소음과 겨울 찬바람을 막아주는 현관 중문</h3>
-              <p>
+              <span class="space-badge" data-i18n="sp3Badge">03 · 현관 중문 &amp; 보안</span>
+              <h3 data-i18n="sp3Title">복도 소음과 겨울 찬바람을 막아주는 현관 중문</h3>
+              <p data-i18n="sp3Desc">
                 현관과 방 사이에 독립 중문이 있어 복도 발소리나 외부 소음을 확실히 줄여주고,
                 겨울철 난방 열기가 빠져나가는 것도 막아줍니다. 디지털 도어락과 신발장도 깔끔하게 구비되어 있습니다.
               </p>
               <ul class="space-points">
-                <li>현관 중문으로 방음 · 단열 보온 효과</li>
-                <li>열쇠 필요 없는 디지털 도어락 설치</li>
-                <li>현관 전용 신발장으로 깔끔한 출입구</li>
+                <li data-i18n="sp3Pt1">현관 중문으로 방음 · 단열 보온 효과</li>
+                <li data-i18n="sp3Pt2">열쇠 필요 없는 디지털 도어락 설치</li>
+                <li data-i18n="sp3Pt3">현관 전용 신발장으로 깔끔한 출입구</li>
               </ul>
             </div>
           </article>
@@ -549,26 +564,28 @@
                 class="gallery-trigger space-photo-btn"
                 data-full="assets/images/2017-04_kitchen.jpg"
                 data-caption="방과 주방 사이 중문 — 드럼세탁기, 인덕션, 냉장고, 전자레인지, 건조대"
+                data-caption-en="Separate kitchen & laundry room with drum washer, induction stove, fridge, microwave, and drying rack"
               >
                 <img
                   src="assets/images/2017-04_kitchen.jpg"
                   alt="중문 너머 싱크대, 드럼세탁기, 냉장고, 전자레인지가 있는 분리형 주방"
                   loading="lazy"
+                  decoding="async"
                 />
-                <span class="zoom-chip">크게 보기</span>
+                <span class="zoom-chip" data-i18n="zoomChip">크게 보기</span>
               </button>
             </div>
             <div class="space-body">
-              <span class="space-badge">04 · 분리형 주방 &amp; 세탁실</span>
-              <h3>요리 냄새 걱정 없는 중문 분리형 주방 · 세탁 공간</h3>
-              <p>
+              <span class="space-badge" data-i18n="sp4Badge">04 · 분리형 주방 &amp; 세탁실</span>
+              <h3 data-i18n="sp4Title">요리 냄새 걱정 없는 중문 분리형 주방 · 세탁 공간</h3>
+              <p data-i18n="sp4Desc">
                 방과 주방 사이에도 중문이 따로 설치되어 있어 요리할 때 방 안에 냄새가 배지 않습니다.
                 개별 드럼세탁기, 인덕션, 냉장고, 전자레인지, 빨래건조대까지 한 공간에 알차게 갖춰져 있습니다.
               </p>
               <ul class="space-points">
-                <li>방~주방 분리 중문으로 음식 냄새 · 소음 차단</li>
-                <li>개별 드럼세탁기 · 인덕션 · 냉장고 · 전자레인지 완비</li>
-                <li>채광 좋은 대형 창문 및 벽걸이 빨래건조대</li>
+                <li data-i18n="sp4Pt1">방~주방 분리 중문으로 음식 냄새 · 소음 차단</li>
+                <li data-i18n="sp4Pt2">개별 드럼세탁기 · 인덕션 · 냉장고 · 전자레인지 완비</li>
+                <li data-i18n="sp4Pt3">채광 좋은 대형 창문 및 벽걸이 빨래건조대</li>
               </ul>
             </div>
           </article>
@@ -581,26 +598,28 @@
                 class="gallery-trigger space-photo-btn"
                 data-full="assets/images/2017-03_bathroom.jpg"
                 data-caption="환기창이 있어 쾌적한 독립 화장실 및 샤워실 (온수 무료)"
+                data-caption-en="Private tiled bathroom with ventilation window and free hot water"
               >
                 <img
                   src="assets/images/2017-03_bathroom.jpg"
                   alt="세면대, 샤워기, 변기, 환기창이 있는 화장실"
                   loading="lazy"
+                  decoding="async"
                 />
-                <span class="zoom-chip">크게 보기</span>
+                <span class="zoom-chip" data-i18n="zoomChip">크게 보기</span>
               </button>
             </div>
             <div class="space-body">
-              <span class="space-badge">05 · 독립 화장실 &amp; 샤워실</span>
-              <h3>환기창이 있어 습기 걱정 적은 깔끔한 화장실</h3>
-              <p>
+              <span class="space-badge" data-i18n="sp5Badge">05 · 독립 화장실 &amp; 샤워실</span>
+              <h3 data-i18n="sp5Title">환기창이 있어 습기 걱정 적은 깔끔한 화장실</h3>
+              <p data-i18n="sp5Desc">
                 자취방 화장실에서 가장 중요한 외부 환기창이 있어 샤워 후에도 습기와 곰팡이 걱정을 덜어줍니다.
                 온수 사용료가 무료라 사계절 내내 부담 없이 따뜻하게 사용할 수 있습니다.
               </p>
               <ul class="space-points">
-                <li>외부 환기창 완비로 빠른 습기 배출</li>
-                <li>온수 사용료 무료 (관리비 0원)</li>
-                <li>샤워기 · 세면대 · 거울 깔끔한 독립 구조</li>
+                <li data-i18n="sp5Pt1">외부 환기창 완비로 빠른 습기 배출</li>
+                <li data-i18n="sp5Pt2">온수 사용료 무료 (관리비 0원)</li>
+                <li data-i18n="sp5Pt3">샤워기 · 세면대 · 거울 깔끔한 독립 구조</li>
               </ul>
             </div>
           </article>
@@ -613,8 +632,8 @@
       <div class="container">
         <div class="section-head">
           <p class="section-kicker">LOCATION &amp; ACCESS</p>
-          <h2>오시는 길 및 주변 대학 안내</h2>
-          <p class="section-sub">
+          <h2 data-i18n="locTitle">오시는 길 및 주변 대학 안내</h2>
+          <p class="section-sub" data-i18n="locSub">
             백석대학교 도보 8분, 700번 버스 종점 바로 옆에 위치해 통학이 편리합니다.
           </p>
         </div>
@@ -625,13 +644,14 @@
             <div id="daumRoughmapContainer1796883216524" class="root_daum_roughmap root_daum_roughmap_landing"></div>
           </div>
           <div class="map-embed-bar">
-            <span>충남 천안시 동남구 문암로 134-4 (안서동 97번지) · 백석대학교 도보 8분</span>
+            <span data-i18n="mapBarText">충남 천안시 동남구 문암로 134-4 (안서동 97번지) · 백석대학교 도보 8분</span>
             <div class="map-embed-actions">
               <a
                 href="https://map.naver.com/p/entry/place/17645387"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-naver btn-sm"
+                data-i18n="naverMapShort"
               >
                 네이버 지도
               </a>
@@ -640,6 +660,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-kakao btn-sm"
+                data-i18n="kakaoMapShort"
               >
                 카카오맵
               </a>
@@ -650,29 +671,29 @@
         <div class="location-grid">
           <div class="location-card">
             <div class="address-box">
-              <span class="address-label">도로명 · 지번 주소</span>
-              <p class="address-text" id="address-text">충남 천안시 동남구 문암로 134-4 (안서동 97번지)</p>
-              <button type="button" class="btn btn-outline btn-sm" id="copy-address-btn">
+              <span class="address-label" data-i18n="addrLabel">도로명 · 지번 주소</span>
+              <p class="address-text" id="address-text" data-i18n="addrText">충남 천안시 동남구 문암로 134-4 (안서동 97번지)</p>
+              <button type="button" class="btn btn-outline btn-sm" id="copy-address-btn" data-i18n="copyAddrBtn">
                 주소 복사
               </button>
             </div>
 
             <ul class="direction-list">
               <li>
-                <strong>백석대학교에서</strong>
-                <span>백석대학교 위쪽 도보 약 8분 거리, 한솔두솔원룸 바로 옆집</span>
+                <strong data-i18n="dir1Label">백석대학교에서</strong>
+                <span data-i18n="dir1Val">백석대학교 위쪽 도보 약 8분 거리, 한솔두솔원룸 바로 옆집</span>
               </li>
               <li>
-                <strong>버스 이용 시</strong>
-                <span><strong>700번 버스 종점</strong>(안서동 버스정류장 종점) 하차 후 우측 바로 위치</span>
+                <strong data-i18n="dir2Label">버스 이용 시</strong>
+                <span data-i18n-html="dir2Val"><strong>700번 버스 종점</strong>(안서동 버스정류장 종점) 하차 후 우측 바로 위치</span>
               </li>
               <li>
-                <strong>인근 대학교</strong>
-                <span>백석대학교 · 단국대학교(천안) · 호서대학교(천안) · 상명대학교(천안)</span>
+                <strong data-i18n="dir3Label">인근 대학교</strong>
+                <span data-i18n="dir3Val">백석대학교 · 단국대학교(천안) · 호서대학교(천안) · 상명대학교(천안)</span>
               </li>
               <li>
-                <strong>주차 안내</strong>
-                <span>건물 앞 전용 주차장 차량 20대 수용 가능 (방문 주차 무료)</span>
+                <strong data-i18n="dir4Label">주차 안내</strong>
+                <span data-i18n="dir4Val">건물 앞 전용 주차장 차량 20대 수용 가능 (방문 주차 무료)</span>
               </li>
             </ul>
 
@@ -682,6 +703,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-naver"
+                data-i18n="naverMapBtn"
               >
                 네이버 지도에서 보기
               </a>
@@ -690,6 +712,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-kakao"
+                data-i18n="kakaoMapBtn"
               >
                 카카오맵에서 보기
               </a>
@@ -698,39 +721,39 @@
 
           <div class="campus-panel">
             <div class="campus-panel-inner">
-              <div class="route-badge">안서동 대학가 핵심 입지</div>
-              <h3>700번 버스 종점 바로 옆,<br />등교가 가벼워지는 거리</h3>
+              <div class="route-badge" data-i18n="routeBadge">안서동 대학가 핵심 입지</div>
+              <h3 data-i18n-html="routeTitle">700번 버스 종점 바로 옆,<br />등교가 가벼워지는 거리</h3>
               <div class="route-steps">
                 <div class="route-step">
                   <span class="step-dot"></span>
                   <div>
-                    <strong>한샘빌리지</strong>
-                    <span>안서동 97번지 · 한솔두솔원룸 옆집</span>
+                    <strong data-i18n="step1Title">한샘빌리지</strong>
+                    <span data-i18n="step1Sub">안서동 97번지 · 한솔두솔원룸 옆집</span>
                   </div>
                 </div>
                 <div class="route-step">
                   <span class="step-dot"></span>
                   <div>
-                    <strong>700번 버스 종점</strong>
-                    <span>도보 1분 · 천안 시내·역 방면 출발지</span>
+                    <strong data-i18n="step2Title">700번 버스 종점</strong>
+                    <span data-i18n="step2Sub">도보 1분 · 천안 시내·역 방면 출발지</span>
                   </div>
                 </div>
                 <div class="route-step">
                   <span class="step-dot"></span>
                   <div>
-                    <strong>백석대학교</strong>
-                    <span>도보 약 8분 거리</span>
+                    <strong data-i18n="step3Title">백석대학교</strong>
+                    <span data-i18n="step3Sub">도보 약 8분 거리</span>
                   </div>
                 </div>
                 <div class="route-step">
                   <span class="step-dot"></span>
                   <div>
-                    <strong>단국대 · 호서대 · 상명대</strong>
-                    <span>안서동 대학가 차량·버스 편리 이동</span>
+                    <strong data-i18n="step4Title">단국대 · 호서대 · 상명대</strong>
+                    <span data-i18n="step4Sub">안서동 대학가 차량·버스 편리 이동</span>
                   </div>
                 </div>
               </div>
-              <p class="campus-note">
+              <p class="campus-note" data-i18n="campusNote">
                 방문 전 전화 주시면 건물 앞 주차 안내와 함께 직접 방을 보여드립니다.
               </p>
             </div>
@@ -744,48 +767,48 @@
       <div class="container">
         <div class="section-head">
           <p class="section-kicker">FAQ</p>
-          <h2 id="faq-heading">안서동 대학가 자취생들이 자주 묻는 질문</h2>
-          <p class="section-sub">
+          <h2 id="faq-heading" data-i18n="faqTitle">안서동 대학가 자취생들이 자주 묻는 질문</h2>
+          <p class="section-sub" data-i18n="faqSub">
             백석대·단국대·호서대·상명대 통학 및 입주 전 가장 많이 문의하시는 내용을 모았습니다.
           </p>
         </div>
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>백석대학교, 단국대학교, 호서대학교, 상명대학교에서 얼마나 걸리나요?</summary>
-            <p>
+            <summary data-i18n="faq1Q">백석대학교, 단국대학교, 호서대학교, 상명대학교에서 얼마나 걸리나요?</summary>
+            <p data-i18n-html="faq1A">
               <strong>백석대학교</strong> 위쪽 도보 약 8분 거리(한솔두솔원룸 바로 옆집)에 위치해 있습니다.
               <strong>700번 버스 종점</strong>이 바로 옆에 있어 <strong>단국대학교(천안), 호서대학교(천안), 상명대학교(천안)</strong> 및 천안 시내 방면 통학도 편리합니다.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary>월 관리비와 공과금은 어떻게 되나요?</summary>
-            <p>
+            <summary data-i18n="faq2Q">월 관리비와 공과금은 어떻게 되나요?</summary>
+            <p data-i18n-html="faq2A">
               별도의 <strong>월 관리비가 0원</strong>이며 인터넷, 올레TV, 온수 사용료가 모두 무료입니다.
               개별 전기 계량기를 통해 본인이 사용한 전기요금만 투명하게 납부하시면 됩니다.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary>친구와 2명 또는 3명이 함께 살아도 되나요?</summary>
-            <p>
+            <summary data-i18n="faq3Q">친구와 2명 또는 3명이 함께 살아도 되나요?</summary>
+            <p data-i18n-html="faq3A">
               네, 약 <strong>10평대의 넉넉한 공간</strong>에 책상과 의자가 2개 기본 배치되어 있어
               혼자 여유롭게 쓰거나 친구와 2~3인 룸메이트로 거주하기에도 충분합니다.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary>차량 주차가 가능한가요?</summary>
-            <p>
+            <summary data-i18n="faq4Q">차량 주차가 가능한가요?</summary>
+            <p data-i18n-html="faq4A">
               네, 건물 앞에 <strong>차량 20대</strong>까지 수용 가능한 넓은 전용 주차장이 완비되어 있어
               차량을 보유한 학생이나 부모님 방문 시에도 무료로 편하게 주차하실 수 있습니다.
             </p>
           </details>
 
           <details class="faq-item">
-            <summary>계약 기간(년세·반년세)과 방문 상담은 어떻게 하나요?</summary>
-            <p>
+            <summary data-i18n="faq5Q">계약 기간(년세·반년세)과 방문 상담은 어떻게 하나요?</summary>
+            <p data-i18n-html="faq5A">
               <strong>년세</strong>와 <strong>반년세</strong> 모두 상담 가능합니다.
               주인이 직접 관리하고 있어 <a href="tel:010-4515-9624">010-4515-9624</a> 또는
               <a href="tel:010-6427-7765">010-6427-7765</a>로 전화·문자 주시면 공실 현황과 방문 일정을 바로 안내해 드립니다.
@@ -800,8 +823,8 @@
       <div class="container">
         <div class="section-head section-head-light">
           <p class="section-kicker">CONTACT &amp; INQUIRY</p>
-          <h2>입주 · 공실 · 방문 문의</h2>
-          <p class="section-sub">
+          <h2 data-i18n="contactTitle">입주 · 공실 · 방문 문의</h2>
+          <p class="section-sub" data-i18n="contactSub">
             주인이 직접 상담하고 안내해 드립니다. 편하신 번호로 언제든 전화 또는 문자 주세요.
           </p>
         </div>
@@ -809,51 +832,51 @@
         <div class="contact-grid">
           <div class="contact-cards">
             <div class="phone-card">
-              <span class="phone-label">주인 직접 문의 1</span>
+              <span class="phone-label" data-i18n="phoneLabel1">주인 직접 문의 1</span>
               <a href="tel:010-4515-9624" class="phone-number">010-4515-9624</a>
               <div class="phone-actions">
-                <a href="tel:010-4515-9624" class="btn btn-primary btn-sm">전화 걸기</a>
-                <a href="sms:010-4515-9624" class="btn btn-outline btn-sm">문자 보내기</a>
+                <a href="tel:010-4515-9624" class="btn btn-primary btn-sm" data-i18n="callAction">전화 걸기</a>
+                <a href="sms:010-4515-9624" class="btn btn-outline btn-sm" data-i18n="smsAction">문자 보내기</a>
               </div>
             </div>
 
             <div class="phone-card">
-              <span class="phone-label">주인 직접 문의 2</span>
+              <span class="phone-label" data-i18n="phoneLabel2">주인 직접 문의 2</span>
               <a href="tel:010-6427-7765" class="phone-number">010-6427-7765</a>
               <div class="phone-actions">
-                <a href="tel:010-6427-7765" class="btn btn-primary btn-sm">전화 걸기</a>
-                <a href="sms:010-6427-7765" class="btn btn-outline btn-sm">문자 보내기</a>
+                <a href="tel:010-6427-7765" class="btn btn-primary btn-sm" data-i18n="callAction">전화 걸기</a>
+                <a href="sms:010-6427-7765" class="btn btn-outline btn-sm" data-i18n="smsAction">문자 보내기</a>
               </div>
             </div>
           </div>
 
           <div class="sms-helper">
-            <h3>간편 문자 문의 만들기</h3>
-            <p class="sms-helper-desc">
+            <h3 data-i18n="smsHelperTitle">간편 문자 문의 만들기</h3>
+            <p class="sms-helper-desc" data-i18n="smsHelperDesc">
               원하시는 조건을 선택하면 문의 문구가 자동으로 완성됩니다.
             </p>
 
             <form id="sms-form" class="sms-form">
               <div class="form-row">
-                <label for="lease-type">희망 계약 형태</label>
+                <label for="lease-type" data-i18n="smsLeaseLabel">희망 계약 형태</label>
                 <select id="lease-type" name="leaseType">
-                  <option value="년세">년세</option>
-                  <option value="반년세">반년세</option>
-                  <option value="상담 후 결정">상담 후 결정</option>
+                  <option value="년세" data-i18n="optLeaseYear">년세</option>
+                  <option value="반년세" data-i18n="optLeaseHalf">반년세</option>
+                  <option value="상담 후 결정" data-i18n="optLeaseUndecided">상담 후 결정</option>
                 </select>
               </div>
 
               <div class="form-row">
-                <label for="residents">입주 예정 인원</label>
+                <label for="residents" data-i18n="smsResLabel">입주 예정 인원</label>
                 <select id="residents" name="residents">
-                  <option value="1명">1명</option>
-                  <option value="2명">2명</option>
-                  <option value="3명">3명</option>
+                  <option value="1명" data-i18n="optRes1">1명</option>
+                  <option value="2명" data-i18n="optRes2">2명</option>
+                  <option value="3명" data-i18n="optRes3">3명</option>
                 </select>
               </div>
 
               <div class="form-row">
-                <label for="move-in">입주 희망 시기</label>
+                <label for="move-in" data-i18n="smsMoveLabel">입주 희망 시기</label>
                 <input
                   type="text"
                   id="move-in"
@@ -863,15 +886,15 @@
               </div>
 
               <div class="sms-preview-box">
-                <span class="sms-preview-label">미리보기</span>
+                <span class="sms-preview-label" data-i18n="smsPreviewLabel">미리보기</span>
                 <p id="sms-preview"></p>
               </div>
 
               <div class="sms-actions">
-                <a href="sms:010-4515-9624" id="sms-send-link" class="btn btn-primary">
+                <a href="sms:010-4515-9624" id="sms-send-link" class="btn btn-primary" data-i18n="smsSendBtn">
                   바로 문자 보내기
                 </a>
-                <button type="button" id="sms-copy-btn" class="btn btn-outline">
+                <button type="button" id="sms-copy-btn" class="btn btn-outline" data-i18n="smsCopyBtn">
                   문구 복사
                 </button>
               </div>
@@ -887,11 +910,11 @@
     <div class="container footer-inner">
       <address class="footer-brand">
         <strong>한샘빌리지 (Hansem Village)</strong>
-        <p>충남 천안시 동남구 문암로 134-4 (안서동 97번지) · 백석대학교 도보 8분 · 700번 버스 종점 옆</p>
-        <p class="footer-keywords">백석대 원룸 · 단국대 천안 원룸 · 호서대 원룸 · 상명대 원룸 · 천안 안서동 10평대 풀옵션</p>
+        <p data-i18n="footerAddr">충남 천안시 동남구 문암로 134-4 (안서동 97번지) · 백석대학교 도보 8분 · 700번 버스 종점 옆</p>
+        <p class="footer-keywords" data-i18n="footerKeywords">백석대 원룸 · 단국대 천안 원룸 · 호서대 원룸 · 상명대 원룸 · 천안 안서동 10평대 풀옵션</p>
       </address>
       <div class="footer-meta">
-        <span>문의: <a href="tel:010-4515-9624">010-4515-9624</a> / <a href="tel:010-6427-7765">010-6427-7765</a></span>
+        <span><span data-i18n="footerContactLabel">문의</span>: <a href="tel:010-4515-9624">010-4515-9624</a> / <a href="tel:010-6427-7765">010-6427-7765</a></span>
         <span>&copy; Hansem Village. All rights reserved.</span>
       </div>
     </div>
@@ -899,8 +922,8 @@
 
   <!-- Mobile Sticky Bottom Bar -->
   <div class="mobile-sticky-bar" aria-label="빠른 문의">
-    <a href="tel:010-4515-9624" class="sticky-call">전화 문의</a>
-    <a href="#contact" class="sticky-sms">문자 · 방문 상담</a>
+    <a href="tel:010-4515-9624" class="sticky-call" data-i18n="stickyCall">전화 문의</a>
+    <a href="#contact" class="sticky-sms" data-i18n="stickySms">문자 · 방문 상담</a>
   </div>
 
   <!-- Lightbox Modal -->
