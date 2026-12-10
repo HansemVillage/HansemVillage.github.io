@@ -15,7 +15,7 @@
     heroEyebrow: "Anseo-dong, Cheonan · 5 Min to Baekseok Side Gate · International Students Welcome",
     heroTitle: 'Spacious 33㎡ Student Studio,<br /><span class="highlight">0 KRW Maintenance Fee</span>',
     heroDesc:
-      "Located right next to Bus 700 terminus in a quiet study neighborhood. <strong>Hansem Village</strong> includes free Wi-Fi, Olleh TV, and hot water with no monthly maintenance fee — pay only for your own electricity. Separate entryway & kitchen doors make it ideal for solo living or 2–3 roommates.",
+      "Located right next to Bus 700 terminus in a quiet study neighborhood. <strong>Hansem Village</strong> includes free Wi-Fi, Olleh TV, and free off-peak hot water electricity with no monthly maintenance fee — pay only for your own regular electricity. Separate entryway & kitchen doors make it ideal for solo living or 2–3 roommates.",
     heroCtaPrimary: "Inquire / Book a Visit",
     heroCtaSecondary: "Explore Rooms",
     stat1Label: "Room Size",
@@ -32,7 +32,7 @@
     featuresSub: "No hidden monthly fees — just spacious rooms, quiet surroundings, and responsive owner management.",
     feat1Title: "0 KRW Maintenance Fee · Free Utilities",
     feat1Desc:
-      "High-speed internet, Olleh TV, and hot water are all free. No monthly management fee — <strong>you only pay for your metered electricity</strong>.",
+      "High-speed internet, Olleh TV, and <strong>off-peak hot water electricity</strong> are all free. No monthly management fee — <strong>you only pay for your metered regular electricity</strong>.",
     feat2Title: "Spacious 33㎡ Layout · 2–3 Roommates OK",
     feat2Desc:
       "Much larger than typical studios, each unit comes with 2 study desks so you can live comfortably solo or share with 1–2 roommates.",
@@ -68,12 +68,12 @@
     opt3_1: "Air conditioner",
     opt3_2: "Off-peak electric heating & individual thermostat",
     opt3_3: "Individual electric meter (pay only what you use)",
-    opt3_4: "Free Internet, Olleh TV & hot water",
+    opt3_4: "Free Internet, Olleh TV & off-peak hot water electricity",
     opt3_5: "Digital door lock",
     opt3_6: "Private bathroom with ventilation window",
     leaseTitle: "Lease Terms & Pricing",
     leaseDesc:
-      "Both <strong>1-year (annual)</strong> and <strong>6-month (semi-annual)</strong> leases are available. Rent varies by room and occupancy, and <strong>maintenance fee, internet, TV, and hot water are free</strong>.",
+      "Both <strong>1-year (annual)</strong> and <strong>6-month (semi-annual)</strong> leases are available. Rent varies by room and occupancy, and <strong>maintenance fee, internet, TV, and off-peak hot water electricity are free</strong>.",
     leaseTag1: "1-Year / 6-Month Lease",
     leaseTag2: "0 KRW Maintenance Fee",
     leaseTag3: "2–3 Roommates OK",
@@ -111,9 +111,9 @@
     sp5Badge: "05 · Private Bathroom",
     sp5Title: "Clean Private Bathroom With Ventilation Window",
     sp5Desc:
-      "Features an exterior window for quick ventilation after showers to prevent humidity. Hot water is completely free year-round.",
+      "Features an exterior window for quick ventilation after showers to prevent humidity. Off-peak hot water electricity is completely free year-round.",
     sp5Pt1: "Exterior ventilation window for fast drying",
-    sp5Pt2: "Free hot water (0 KRW maintenance fee)",
+    sp5Pt2: "Free off-peak hot water electricity (0 KRW maintenance fee)",
     sp5Pt3: "Private shower, sink & mirror",
     locTitle: "Location & Nearby Universities",
     locSub: "5 min walk to Baekseok Univ. Side Gate (8 min to main gate), right beside the Bus 700 terminus.",
@@ -151,7 +151,7 @@
       "It is a <strong>5-minute walk to the Baekseok University Side Gate</strong> (8-minute walk to the main gate, right next to Hansol-Dusol Studio). With the <strong>Bus 700 terminus</strong> just 1 minute away, commuting to <strong>Dankook, Hoseo, and Sangmyung Universities (Cheonan)</strong> and downtown is very convenient.",
     faq2Q: "What are the monthly maintenance fees and utility bills?",
     faq2A:
-      "There is <strong>0 KRW monthly maintenance fee</strong> — internet, Olleh TV, and hot water are all free. You only pay for your own electricity based on your individual meter.",
+      "There is <strong>0 KRW monthly maintenance fee</strong> — internet, Olleh TV, and <strong>off-peak hot water electricity</strong> are all free. You only pay for your own regular electricity based on your individual meter.",
     faq3Q: "Can 2 or 3 friends live together as roommates?",
     faq3A:
       "Yes! Each room is a spacious <strong>33㎡ (10 pyeong)</strong> with 2 study desks included, making it comfortable for 1 person or 2–3 roommates.",
