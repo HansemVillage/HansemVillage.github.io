@@ -402,13 +402,8 @@
 
         <div class="map-embed-card">
           <div class="map-embed-frame">
-            <iframe
-              title="한샘빌리지 위치 지도 (충남 천안시 동남구 문암로 134-4 / 안서동 97)"
-              src="https://maps.google.com/maps?q=%EC%B6%A9%EB%82%A8+%EC%B2%9C%EC%95%88%EC%8B%9C+%EB%8F%99%EB%82%A8%EA%B5%AC+%EC%95%88%EC%84%9C%EB%8F%99+97&hl=ko&z=16&output=embed"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen
-            ></iframe>
+            <!-- 카카오맵 - 지도퍼가기 -->
+            <div id="daumRoughmapContainer1796883216524" class="root_daum_roughmap root_daum_roughmap_landing"></div>
           </div>
           <div class="map-embed-bar">
             <span>충남 천안시 동남구 문암로 134-4 (안서동 97번지) · 백석대학교 도보 8분</span>
@@ -422,7 +417,7 @@
                 네이버 지도
               </a>
               <a
-                href="https://map.kakao.com/?q=%EC%B6%A9%EB%82%A8%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EB%8F%99%EB%82%A8%EA%B5%AC%20%EB%AC%B8%EC%95%94%EB%A1%9C%20134-4"
+                href="https://place.map.kakao.com/1396250999"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-kakao btn-sm"
@@ -472,7 +467,7 @@
                 네이버 지도에서 보기
               </a>
               <a
-                href="https://map.kakao.com/?q=%EC%B6%A9%EB%82%A8%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EB%8F%99%EB%82%A8%EA%B5%AC%20%EB%AC%B8%EC%95%94%EB%A1%9C%20134-4"
+                href="https://place.map.kakao.com/1396250999"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-kakao"
@@ -661,6 +656,18 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
+  <!-- Kakao Map Roughmap Loader -->
+  <script charset="UTF-8" class="daum_roughmap_loader_script" src="https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js"></script>
+  <script charset="UTF-8">
+    if (window.daum && window.daum.roughmap) {
+      new daum.roughmap.Lander({
+        "timestamp": "1796883216524",
+        "key": "5s6nyog5c3t",
+        "mapWidth": "1140",
+        "mapHeight": "400"
+      }).render();
+    }
+  </script>
   <script src="script.js"></script>
 </body>
 </html>

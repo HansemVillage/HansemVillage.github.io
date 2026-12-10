@@ -712,15 +712,17 @@ button {
 .map-embed-frame {
   position: relative;
   width: 100%;
-  height: 400px;
+  min-height: 400px;
   background: var(--bg-alt);
 }
 
-.map-embed-frame iframe {
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
+.map-embed-frame .root_daum_roughmap {
+  width: 100% !important;
+  padding: 0 !important;
+}
+
+.map-embed-frame .root_daum_roughmap .wrap_map {
+  height: 400px !important;
 }
 
 .map-embed-bar {
@@ -1267,7 +1269,11 @@ button {
   }
 
   .map-embed-frame {
-    height: 300px;
+    min-height: 300px;
+  }
+
+  .map-embed-frame .root_daum_roughmap .wrap_map {
+    height: 300px !important;
   }
 
   .direction-list li {
