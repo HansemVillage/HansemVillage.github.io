@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hansemvillage.github.io/sitemap.xml

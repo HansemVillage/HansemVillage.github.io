@@ -61,6 +61,29 @@ button {
   cursor: pointer;
 }
 
+:focus-visible {
+  outline: 3px solid rgba(22, 119, 255, 0.45);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 200;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 14px;
+}
+
 .container {
   width: min(100% - 32px, var(--container));
   margin-inline: auto;
@@ -930,6 +953,69 @@ button {
   color: #ebf3ff;
 }
 
+/* ---------- FAQ ---------- */
+.faq-list {
+  max-width: 820px;
+  margin-inline: auto;
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 28px 20px 0;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--ink);
+  position: relative;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: var(--primary);
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  margin: 0;
+  padding: 0 0 20px;
+  color: var(--ink-muted);
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+
+.faq-item p strong {
+  color: var(--ink);
+}
+
+.faq-item p a {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
 /* ---------- Contact ---------- */
 .section-contact {
   background: #f0f6ff;
@@ -1110,6 +1196,10 @@ button {
   flex-wrap: wrap;
 }
 
+.footer-brand {
+  font-style: normal;
+}
+
 .footer-brand strong {
   display: block;
   color: var(--ink);
@@ -1119,6 +1209,12 @@ button {
 
 .footer-brand p {
   margin: 0;
+}
+
+.footer-keywords {
+  margin-top: 6px !important;
+  font-size: 0.8rem;
+  color: #7c8798;
 }
 
 .footer-meta {
@@ -1332,5 +1428,18 @@ button {
 
   .toast {
     bottom: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }
