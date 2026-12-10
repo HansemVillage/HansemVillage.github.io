@@ -1,25 +1,25 @@
 /* =========================================================
    Hansem Village (한샘빌리지) — Static Homepage Styles
-   Alabaster + Midnight Slate Navy + Warm Bronze Accent
+   Crisp White + Vivid Modern Blue (#1677FF)
    ========================================================= */
 
 :root {
-  --bg: #fafafa;
-  --bg-alt: #f3f4f6;
+  --bg: #ffffff;
+  --bg-alt: #f5f8fc;
   --surface: #ffffff;
-  --ink: #171a21;
-  --ink-muted: #5a6170;
-  --primary: #1f2a44;
-  --primary-dark: #141c2e;
-  --primary-soft: #eef1f7;
-  --accent: #b07d56;
-  --accent-soft: #f7efe8;
-  --border: #e5e7eb;
+  --ink: #191f28;
+  --ink-muted: #5b6574;
+  --primary: #1677ff;
+  --primary-dark: #0958d9;
+  --primary-soft: #ebf3ff;
+  --accent: #0ea5e9;
+  --accent-soft: #e0f2fe;
+  --border: #e5eaf2;
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
-  --shadow-sm: 0 4px 16px rgba(23, 26, 33, 0.05);
-  --shadow-md: 0 14px 36px rgba(23, 26, 33, 0.09);
+  --shadow-sm: 0 4px 16px rgba(22, 119, 255, 0.06);
+  --shadow-md: 0 14px 36px rgba(25, 31, 40, 0.09);
   --container: 1140px;
   --header-h: 72px;
 }
@@ -144,9 +144,9 @@ button {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(250, 250, 250, 0.9);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(229, 231, 235, 0.85);
+  border-bottom: 1px solid rgba(229, 234, 242, 0.9);
 }
 
 .header-inner {
@@ -363,7 +363,7 @@ button {
 .stat-item dd span {
   font-size: 0.76rem;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--primary);
   margin-top: 2px;
 }
 
@@ -430,7 +430,7 @@ button {
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.14em;
-  color: var(--accent);
+  color: var(--primary);
 }
 
 .section-head h2 {
@@ -563,11 +563,11 @@ button {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--accent);
+  background: var(--primary);
 }
 
 .lease-banner {
-  background: linear-gradient(135deg, #1f2a44 0%, #2a3859 100%);
+  background: linear-gradient(135deg, #1677ff 0%, #3b8eff 100%);
   color: #ffffff;
   border-radius: var(--radius-md);
   padding: 28px 32px;
@@ -585,7 +585,7 @@ button {
 
 .lease-banner p {
   margin: 0;
-  color: #d6dce8;
+  color: #e6f0ff;
   font-size: 0.95rem;
   max-width: 62ch;
 }
@@ -821,7 +821,7 @@ button {
 }
 
 .campus-panel {
-  background: linear-gradient(155deg, #1f2a44 0%, #141c2e 100%);
+  background: linear-gradient(155deg, #1677ff 0%, #0958d9 100%);
   color: #ffffff;
   border-radius: var(--radius-md);
   padding: 32px;
@@ -834,7 +834,7 @@ button {
   display: inline-block;
   padding: 5px 12px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.18);
   font-size: 0.8rem;
   font-weight: 600;
   margin-bottom: 14px;
@@ -861,7 +861,7 @@ button {
   top: 8px;
   bottom: 8px;
   width: 2px;
-  background: rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.35);
 }
 
 .route-step {
@@ -878,8 +878,8 @@ button {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: #d6a47c;
-  border: 2px solid #1f2a44;
+  background: #ffffff;
+  border: 2px solid #1677ff;
 }
 
 .route-step strong {
@@ -889,29 +889,29 @@ button {
 
 .route-step span {
   font-size: 0.84rem;
-  color: #c9d2e3;
+  color: #dceaff;
 }
 
 .campus-note {
   margin: 0;
   padding-top: 16px;
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 1px solid rgba(255, 255, 255, 0.24);
   font-size: 0.88rem;
-  color: #dce2ee;
+  color: #ebf3ff;
 }
 
 /* ---------- Contact ---------- */
 .section-contact {
-  background: #141925;
-  color: #ffffff;
+  background: #f0f6ff;
+  color: var(--ink);
 }
 
 .section-head-light .section-kicker {
-  color: #d6a47c;
+  color: var(--primary);
 }
 
 .section-head-light .section-sub {
-  color: #bac2d1;
+  color: var(--ink-muted);
 }
 
 .contact-grid {
@@ -927,16 +927,18 @@ button {
 }
 
 .phone-card {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 24px;
+  box-shadow: var(--shadow-sm);
 }
 
 .phone-label {
   display: block;
   font-size: 0.82rem;
-  color: #aeb8cc;
+  font-weight: 700;
+  color: var(--primary);
   margin-bottom: 6px;
 }
 
@@ -945,7 +947,7 @@ button {
   font-size: clamp(1.5rem, 2.5vw, 1.9rem);
   font-weight: 800;
   letter-spacing: -0.02em;
-  color: #ffffff;
+  color: var(--ink);
   margin-bottom: 16px;
 }
 
@@ -956,21 +958,22 @@ button {
 }
 
 .section-contact .btn-outline {
-  color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.28);
+  color: var(--ink);
+  border-color: var(--border);
 }
 
 .section-contact .btn-outline:hover {
-  background: rgba(255, 255, 255, 0.12);
-  border-color: #ffffff;
-  color: #ffffff;
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 .blog-link-card {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 20px 24px;
+  box-shadow: var(--shadow-sm);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -986,14 +989,16 @@ button {
 
 .blog-link-card span {
   font-size: 0.84rem;
-  color: #aeb8cc;
+  color: var(--ink-muted);
 }
 
 .sms-helper {
   background: var(--surface);
   color: var(--ink);
+  border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 28px;
+  box-shadow: var(--shadow-sm);
 }
 
 .sms-helper h3 {
@@ -1084,8 +1089,9 @@ button {
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: #0e121b;
-  color: #9ba4b8;
+  background: #ffffff;
+  color: var(--ink-muted);
+  border-top: 1px solid var(--border);
   padding: 32px 0;
   font-size: 0.88rem;
 }
@@ -1100,7 +1106,7 @@ button {
 
 .footer-brand strong {
   display: block;
-  color: #ffffff;
+  color: var(--ink);
   font-size: 1rem;
   margin-bottom: 4px;
 }
