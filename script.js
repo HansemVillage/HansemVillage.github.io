@@ -135,7 +135,7 @@
   const copyAddressBtn = document.getElementById("copy-address-btn");
   if (copyAddressBtn) {
     copyAddressBtn.addEventListener("click", () => {
-      copyText("충남 천안시 동남구 안서동 97번지", "주소가 복사되었습니다.");
+      copyText("충남 천안시 동남구 문암로 134-4 (안서동 97번지)", "주소가 복사되었습니다.");
     });
   }
 
@@ -158,7 +158,9 @@
     const text = buildSmsText();
     if (smsPreview) smsPreview.textContent = text;
     if (smsSendLink) {
-      smsSendLink.href = `sms:010-4515-9624?body=${encodeURIComponent(text)}`;
+      const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+      const separator = isIOS ? "&" : "?";
+      smsSendLink.href = `sms:010-4515-9624${separator}body=${encodeURIComponent(text)}`;
     }
   }
 

@@ -1,25 +1,25 @@
 /* =========================================================
    Hansem Village (한샘빌리지) — Static Homepage Styles
-   Warm Ivory + Forest Green + Natural Wood Accent
+   Alabaster + Midnight Slate Navy + Warm Bronze Accent
    ========================================================= */
 
 :root {
-  --bg: #faf8f4;
-  --bg-alt: #f2eee6;
+  --bg: #fafafa;
+  --bg-alt: #f3f4f6;
   --surface: #ffffff;
-  --ink: #1c2622;
-  --ink-muted: #54615b;
-  --primary: #1f513f;
-  --primary-dark: #163b2e;
-  --primary-soft: #e7f0ec;
-  --accent: #c56a3f;
-  --accent-soft: #f9ece4;
-  --border: #e4ded3;
+  --ink: #171a21;
+  --ink-muted: #5a6170;
+  --primary: #1f2a44;
+  --primary-dark: #141c2e;
+  --primary-soft: #eef1f7;
+  --accent: #b07d56;
+  --accent-soft: #f7efe8;
+  --border: #e5e7eb;
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
-  --shadow-sm: 0 4px 14px rgba(28, 38, 34, 0.06);
-  --shadow-md: 0 14px 36px rgba(28, 38, 34, 0.1);
+  --shadow-sm: 0 4px 16px rgba(23, 26, 33, 0.05);
+  --shadow-md: 0 14px 36px rgba(23, 26, 33, 0.09);
   --container: 1140px;
   --header-h: 72px;
 }
@@ -144,9 +144,9 @@ button {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(250, 248, 244, 0.92);
+  background: rgba(250, 250, 250, 0.9);
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(228, 222, 211, 0.8);
+  border-bottom: 1px solid rgba(229, 231, 235, 0.85);
 }
 
 .header-inner {
@@ -379,7 +379,7 @@ button {
 
 .hero-photo-frame img {
   width: 100%;
-  aspect-ratio: 731 / 508;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
@@ -388,8 +388,8 @@ button {
   left: 16px;
   bottom: 16px;
   right: 16px;
-  background: rgba(28, 38, 34, 0.84);
-  backdrop-filter: blur(8px);
+  background: rgba(23, 26, 33, 0.82);
+  backdrop-filter: blur(10px);
   color: #ffffff;
   padding: 14px 18px;
   border-radius: 14px;
@@ -407,7 +407,7 @@ button {
 
 .hero-badge-sub {
   font-size: 0.82rem;
-  color: #d7e5df;
+  color: #d3d9e6;
 }
 
 /* ---------- Sections ---------- */
@@ -567,7 +567,7 @@ button {
 }
 
 .lease-banner {
-  background: var(--primary);
+  background: linear-gradient(135deg, #1f2a44 0%, #2a3859 100%);
   color: #ffffff;
   border-radius: var(--radius-md);
   padding: 28px 32px;
@@ -585,7 +585,7 @@ button {
 
 .lease-banner p {
   margin: 0;
-  color: #dceae4;
+  color: #d6dce8;
   font-size: 0.95rem;
   max-width: 62ch;
 }
@@ -682,7 +682,7 @@ button {
   position: absolute;
   inset: auto 0 0 0;
   padding: 28px 14px 12px;
-  background: linear-gradient(to top, rgba(20, 28, 25, 0.86), rgba(20, 28, 25, 0));
+  background: linear-gradient(to top, rgba(18, 22, 32, 0.84), rgba(18, 22, 32, 0));
   color: #ffffff;
   display: flex;
   flex-direction: column;
@@ -696,10 +696,51 @@ button {
 
 .gallery-overlay span {
   font-size: 0.78rem;
-  color: #dce6e1;
+  color: #d6dce8;
 }
 
 /* ---------- Location ---------- */
+.map-embed-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 24px;
+}
+
+.map-embed-frame {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background: var(--bg-alt);
+}
+
+.map-embed-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.map-embed-bar {
+  padding: 14px 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.map-embed-actions {
+  display: flex;
+  gap: 8px;
+}
+
 .location-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
@@ -780,7 +821,7 @@ button {
 }
 
 .campus-panel {
-  background: linear-gradient(155deg, #1f513f 0%, #14362a 100%);
+  background: linear-gradient(155deg, #1f2a44 0%, #141c2e 100%);
   color: #ffffff;
   border-radius: var(--radius-md);
   padding: 32px;
@@ -820,7 +861,7 @@ button {
   top: 8px;
   bottom: 8px;
   width: 2px;
-  background: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.22);
 }
 
 .route-step {
@@ -837,8 +878,8 @@ button {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: #f5b994;
-  border: 2px solid #1f513f;
+  background: #d6a47c;
+  border: 2px solid #1f2a44;
 }
 
 .route-step strong {
@@ -848,29 +889,29 @@ button {
 
 .route-step span {
   font-size: 0.84rem;
-  color: #cde0d8;
+  color: #c9d2e3;
 }
 
 .campus-note {
   margin: 0;
   padding-top: 16px;
-  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
   font-size: 0.88rem;
-  color: #dcebe5;
+  color: #dce2ee;
 }
 
 /* ---------- Contact ---------- */
 .section-contact {
-  background: #1c2622;
+  background: #141925;
   color: #ffffff;
 }
 
 .section-head-light .section-kicker {
-  color: #f0a781;
+  color: #d6a47c;
 }
 
 .section-head-light .section-sub {
-  color: #c2cec8;
+  color: #bac2d1;
 }
 
 .contact-grid {
@@ -895,7 +936,7 @@ button {
 .phone-label {
   display: block;
   font-size: 0.82rem;
-  color: #b7c6bf;
+  color: #aeb8cc;
   margin-bottom: 6px;
 }
 
@@ -945,7 +986,7 @@ button {
 
 .blog-link-card span {
   font-size: 0.84rem;
-  color: #b7c6bf;
+  color: #aeb8cc;
 }
 
 .sms-helper {
@@ -1043,8 +1084,8 @@ button {
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: #141b18;
-  color: #a6b4ad;
+  background: #0e121b;
+  color: #9ba4b8;
   padding: 32px 0;
   font-size: 0.88rem;
 }
@@ -1085,7 +1126,7 @@ button {
   position: fixed;
   inset: 0;
   z-index: 100;
-  background: rgba(12, 18, 15, 0.92);
+  background: rgba(14, 18, 27, 0.92);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1115,7 +1156,7 @@ button {
 }
 
 .lightbox-figure figcaption {
-  color: #e4ece8;
+  color: #e4e8f0;
   font-size: 0.95rem;
   text-align: center;
 }
@@ -1217,6 +1258,10 @@ button {
 
   .section {
     padding: 56px 0;
+  }
+
+  .map-embed-frame {
+    height: 300px;
   }
 
   .direction-list li {
