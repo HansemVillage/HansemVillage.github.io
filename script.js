@@ -25,7 +25,7 @@
     stat3Label: "Campus Access",
     stat3Val: "5 min walk <span>Side Gate · 8 min main</span>",
     stat4Label: "Parking",
-    stat4Val: "20 spaces <span>Free parking</span>",
+    stat4Val: "Free Parking <span>Private lot</span>",
     heroBadgeTitle: "Owner-Managed · Fast Repairs",
     heroBadgeSub: "Annual / Semi-Annual · 134-4 Munam-ro",
     featuresTitle: "6 Reasons Students & Parents Choose Hansem Village",
@@ -39,7 +39,7 @@
     feat3Title: "Dual Sliding Partition Doors",
     feat3Desc:
       "Separate sliding doors for both the entryway and kitchen block cooking smells and hallway noise while keeping your room warm in winter.",
-    feat4Title: "20-Car Dedicated Parking Lot",
+    feat4Title: "Dedicated Private Parking Lot (Free)",
     feat4Desc:
       "Spacious private parking with covered bays right in front of the building — convenient for students with cars and visiting family.",
     feat5Title: "Direct Owner Management · Fast Maintenance",
@@ -131,7 +131,7 @@
     dir3Label: "Nearby Campuses",
     dir3Val: "Baekseok Univ. · Dankook Univ. (Cheonan) · Hoseo Univ. · Sangmyung Univ.",
     dir4Label: "Parking",
-    dir4Val: "20-car private parking lot in front of the building (free for residents & visitors)",
+    dir4Val: "Spacious private parking lot in front of the building (free for residents & visitors)",
     naverMapBtn: "Open in Naver Map",
     kakaoMapBtn: "Open in Kakao Map",
     routeBadge: "Anseo-dong University District",
@@ -158,7 +158,7 @@
       "Yes! Each room is a spacious <strong>33㎡ (10 pyeong)</strong> with 2 study desks included, making it comfortable for 1 person or 2–3 roommates.",
     faq4Q: "Is parking available?",
     faq4A:
-      "Yes, there is a free private parking lot right in front of the building with space for <strong>up to 20 cars</strong>.",
+      "Yes, there is a <strong>spacious private parking lot</strong> right in front of the building — free for residents and visitors.",
     faq5Q: "What lease terms are available and how do I schedule a visit?",
     faq5A:
       "Both <strong>1-year</strong> and <strong>6-month</strong> leases are available. Contact the owner directly at <a href=\"tel:010-4515-9624\">010-4515-9624</a> or <a href=\"tel:010-6427-7765\">010-6427-7765</a> by phone or SMS to check room availability.",
