@@ -44,8 +44,8 @@
 
       <nav class="main-nav" aria-label="주요 메뉴">
         <a href="#features">특장점</a>
-        <a href="#options">공간·옵션</a>
-        <a href="#gallery">실제 사진</a>
+        <a href="#options">풀옵션</a>
+        <a href="#gallery">공간 소개</a>
         <a href="#location">위치·교통</a>
         <a href="#contact">입주 문의</a>
       </nav>
@@ -74,8 +74,8 @@
     <!-- Mobile Navigation Drawer -->
     <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴" hidden>
       <a href="#features">특장점</a>
-      <a href="#options">공간·옵션</a>
-      <a href="#gallery">실제 사진</a>
+      <a href="#options">풀옵션</a>
+      <a href="#gallery">공간 소개</a>
       <a href="#location">위치·교통</a>
       <a href="#contact">입주 문의</a>
       <a href="tel:010-4515-9624" class="mobile-nav-call">010-4515-9624 전화 걸기</a>
@@ -316,75 +316,177 @@
       </div>
     </section>
 
-    <!-- Photo Gallery Section -->
+    <!-- Space-by-Space Showcase Section -->
     <section class="section section-alt" id="gallery">
       <div class="container">
         <div class="section-head">
-          <p class="section-kicker">PHOTO GALLERY</p>
-          <h2>한샘빌리지 실제 건물 · 내부 사진</h2>
+          <p class="section-kicker">ROOM TOUR</p>
+          <h2>공간별로 자세히 보는 한샘빌리지</h2>
           <p class="section-sub">
-            사진을 클릭하면 크게 보실 수 있습니다. 호실에 따라 가구 배치와 벽지 색상이 일부 다를 수 있습니다.
+            각 공간의 실제 사진과 생활할 때 체감되는 장점을 정리했습니다. 사진을 누르면 크게 볼 수 있습니다.
           </p>
         </div>
 
-        <div class="gallery-filters" role="tablist" aria-label="사진 분류">
-          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">전체</button>
-          <button type="button" class="filter-btn" data-filter="room" role="tab" aria-selected="false">방·책상</button>
-          <button type="button" class="filter-btn" data-filter="entry" role="tab" aria-selected="false">현관·중문</button>
-          <button type="button" class="filter-btn" data-filter="kitchen" role="tab" aria-selected="false">주방·세탁</button>
-          <button type="button" class="filter-btn" data-filter="bath" role="tab" aria-selected="false">화장실</button>
-        </div>
+        <div class="space-list">
+          <!-- 01. 방 내부 & 학습 공간 -->
+          <article class="space-card">
+            <div class="space-media">
+              <button
+                type="button"
+                class="gallery-trigger space-photo-btn"
+                data-full="assets/images/2017-01_room-desk.jpg"
+                data-caption="2인 거주에도 넉넉한 책상 2개, TV, 개별 온도조절기"
+              >
+                <img
+                  src="assets/images/2017-01_room-desk.jpg"
+                  alt="책상 2개와 의자, TV, 온도조절기가 배치된 방 내부"
+                  loading="lazy"
+                />
+                <span class="zoom-chip">크게 보기</span>
+              </button>
+            </div>
+            <div class="space-body">
+              <span class="space-badge">01 · 방 내부 &amp; 학습 공간</span>
+              <h3>혼자 넓게, 친구와 둘이서도 넉넉한 10평대 방</h3>
+              <p>
+                답답한 일반 원룸이 아니라 약 10평대의 여유로운 구조입니다. 책상과 의자가 2개 기본 배치되어 있어
+                과제나 시험 공부하기 편하고, 룸메이트와 2~3인이 함께 지내도 동선이 겹치지 않습니다.
+              </p>
+              <ul class="space-points">
+                <li>책상 2개 · 의자 2개 기본 배치</li>
+                <li>평면 TV · 무료 인터넷 &amp; 올레TV 제공</li>
+                <li>심야전기난방 개별 온도조절기 설치</li>
+              </ul>
+            </div>
+          </article>
 
-        <div class="gallery-grid" id="gallery-grid">
-          <figure class="gallery-item" data-category="room">
-            <button type="button" class="gallery-trigger" data-full="assets/images/2017-01_room-desk.jpg" data-caption="2인 거주에도 넉넉한 책상 2개, TV, 개별 온도조절기">
-              <img src="assets/images/2017-01_room-desk.jpg" alt="책상 2개와 의자, TV, 온도조절기가 배치된 방 내부" loading="lazy" />
-              <span class="gallery-overlay">
-                <strong>방 내부 · 책상 2개</strong>
-                <span>2~3인 거주 가능 · TV</span>
-              </span>
-            </button>
-          </figure>
+          <!-- 02. 옷장 & 책장 수납 -->
+          <article class="space-card space-card-reverse">
+            <div class="space-media">
+              <button
+                type="button"
+                class="gallery-trigger space-photo-btn"
+                data-full="assets/images/2017-02_closet.jpg"
+                data-caption="수납이 넉넉한 옷장, 책장, 서랍 책상 구성"
+              >
+                <img
+                  src="assets/images/2017-02_closet.jpg"
+                  alt="옷장과 책장, 서랍 책상이 배치된 방 내부"
+                  loading="lazy"
+                />
+                <span class="zoom-chip">크게 보기</span>
+              </button>
+            </div>
+            <div class="space-body">
+              <span class="space-badge">02 · 옷장 &amp; 책장 수납</span>
+              <h3>짐이 많아도 깔끔하게 정리되는 넉넉한 수납</h3>
+              <p>
+                대형 2도어 옷장과 높은 책장, 서랍형 책상이 한 벽면에 깔끔하게 맞춰져 있습니다.
+                계절 옷부터 전공 서적, 자취 생활용품까지 별도 수납장을 사지 않아도 여유 있게 들어갑니다.
+              </p>
+              <ul class="space-points">
+                <li>겨울 외투까지 넉넉한 대형 2도어 옷장</li>
+                <li>전공 교재와 소품을 정리하기 좋은 높은 책장</li>
+                <li>서랍장 일체형 와이드 책상</li>
+              </ul>
+            </div>
+          </article>
 
-          <figure class="gallery-item" data-category="room">
-            <button type="button" class="gallery-trigger" data-full="assets/images/2017-02_closet.jpg" data-caption="수납이 넉넉한 옷장, 책장, 서랍 책상 구성">
-              <img src="assets/images/2017-02_closet.jpg" alt="옷장과 책장, 서랍 책상이 배치된 방 내부" loading="lazy" />
-              <span class="gallery-overlay">
-                <strong>옷장 · 책장 수납</strong>
-                <span>넉넉한 의류·교재 수납</span>
-              </span>
-            </button>
-          </figure>
+          <!-- 03. 현관 중문 & 보안 -->
+          <article class="space-card">
+            <div class="space-media">
+              <button
+                type="button"
+                class="gallery-trigger space-photo-btn"
+                data-full="assets/images/2017-05_entry.jpg"
+                data-caption="디지털 도어락과 신발장이 설치된 독립 현관 중문"
+              >
+                <img
+                  src="assets/images/2017-05_entry.jpg"
+                  alt="디지털 도어락과 신발장이 보이는 현관 중문"
+                  loading="lazy"
+                />
+                <span class="zoom-chip">크게 보기</span>
+              </button>
+            </div>
+            <div class="space-body">
+              <span class="space-badge">03 · 현관 중문 &amp; 보안</span>
+              <h3>복도 소음과 겨울 찬바람을 막아주는 현관 중문</h3>
+              <p>
+                현관과 방 사이에 독립 중문이 있어 복도 발소리나 외부 소음을 확실히 줄여주고,
+                겨울철 난방 열기가 빠져나가는 것도 막아줍니다. 디지털 도어락과 신발장도 깔끔하게 구비되어 있습니다.
+              </p>
+              <ul class="space-points">
+                <li>현관 중문으로 방음 · 단열 보온 효과</li>
+                <li>열쇠 필요 없는 디지털 도어락 설치</li>
+                <li>현관 전용 신발장으로 깔끔한 출입구</li>
+              </ul>
+            </div>
+          </article>
 
-          <figure class="gallery-item" data-category="entry">
-            <button type="button" class="gallery-trigger" data-full="assets/images/2017-05_entry.jpg" data-caption="디지털 도어락과 신발장이 설치된 독립 현관 중문">
-              <img src="assets/images/2017-05_entry.jpg" alt="디지털 도어락과 신발장이 보이는 현관 중문" loading="lazy" />
-              <span class="gallery-overlay">
-                <strong>현관 중문 · 도어락</strong>
-                <span>외부 소음 차단 · 단열</span>
-              </span>
-            </button>
-          </figure>
+          <!-- 04. 분리형 주방 & 세탁실 -->
+          <article class="space-card space-card-reverse">
+            <div class="space-media">
+              <button
+                type="button"
+                class="gallery-trigger space-photo-btn"
+                data-full="assets/images/2017-04_kitchen.jpg"
+                data-caption="방과 주방 사이 중문 — 드럼세탁기, 인덕션, 냉장고, 전자레인지, 건조대"
+              >
+                <img
+                  src="assets/images/2017-04_kitchen.jpg"
+                  alt="중문 너머 싱크대, 드럼세탁기, 냉장고, 전자레인지가 있는 분리형 주방"
+                  loading="lazy"
+                />
+                <span class="zoom-chip">크게 보기</span>
+              </button>
+            </div>
+            <div class="space-body">
+              <span class="space-badge">04 · 분리형 주방 &amp; 세탁실</span>
+              <h3>요리 냄새 걱정 없는 중문 분리형 주방 · 세탁 공간</h3>
+              <p>
+                방과 주방 사이에도 중문이 따로 설치되어 있어 요리할 때 방 안에 냄새가 배지 않습니다.
+                개별 드럼세탁기, 인덕션, 냉장고, 전자레인지, 빨래건조대까지 한 공간에 알차게 갖춰져 있습니다.
+              </p>
+              <ul class="space-points">
+                <li>방~주방 분리 중문으로 음식 냄새 · 소음 차단</li>
+                <li>개별 드럼세탁기 · 인덕션 · 냉장고 · 전자레인지 완비</li>
+                <li>채광 좋은 대형 창문 및 벽걸이 빨래건조대</li>
+              </ul>
+            </div>
+          </article>
 
-          <figure class="gallery-item" data-category="kitchen">
-            <button type="button" class="gallery-trigger" data-full="assets/images/2017-04_kitchen.jpg" data-caption="방과 주방 사이 중문 — 드럼세탁기, 인덕션, 냉장고, 전자레인지, 건조대">
-              <img src="assets/images/2017-04_kitchen.jpg" alt="중문 너머 싱크대, 드럼세탁기, 냉장고, 전자레인지가 있는 분리형 주방" loading="lazy" />
-              <span class="gallery-overlay">
-                <strong>분리형 주방 · 세탁실</strong>
-                <span>중문 분리 · 드럼세탁기</span>
-              </span>
-            </button>
-          </figure>
-
-          <figure class="gallery-item" data-category="bath">
-            <button type="button" class="gallery-trigger" data-full="assets/images/2017-03_bathroom.jpg" data-caption="환기창이 있어 쾌적한 독립 화장실 및 샤워실 (온수 무료)">
-              <img src="assets/images/2017-03_bathroom.jpg" alt="세면대, 샤워기, 변기, 환기창이 있는 화장실" loading="lazy" />
-              <span class="gallery-overlay">
-                <strong>독립 화장실 · 샤워실</strong>
-                <span>환기창 완비 · 온수 무료</span>
-              </span>
-            </button>
-          </figure>
+          <!-- 05. 독립 화장실 & 샤워실 -->
+          <article class="space-card">
+            <div class="space-media">
+              <button
+                type="button"
+                class="gallery-trigger space-photo-btn"
+                data-full="assets/images/2017-03_bathroom.jpg"
+                data-caption="환기창이 있어 쾌적한 독립 화장실 및 샤워실 (온수 무료)"
+              >
+                <img
+                  src="assets/images/2017-03_bathroom.jpg"
+                  alt="세면대, 샤워기, 변기, 환기창이 있는 화장실"
+                  loading="lazy"
+                />
+                <span class="zoom-chip">크게 보기</span>
+              </button>
+            </div>
+            <div class="space-body">
+              <span class="space-badge">05 · 독립 화장실 &amp; 샤워실</span>
+              <h3>환기창이 있어 습기 걱정 적은 깔끔한 화장실</h3>
+              <p>
+                자취방 화장실에서 가장 중요한 외부 환기창이 있어 샤워 후에도 습기와 곰팡이 걱정을 덜어줍니다.
+                온수 사용료가 무료라 사계절 내내 부담 없이 따뜻하게 사용할 수 있습니다.
+              </p>
+              <ul class="space-points">
+                <li>외부 환기창 완비로 빠른 습기 배출</li>
+                <li>온수 사용료 무료 (관리비 0원)</li>
+                <li>샤워기 · 세면대 · 거울 깔끔한 독립 구조</li>
+              </ul>
+            </div>
+          </article>
         </div>
       </div>
     </section>

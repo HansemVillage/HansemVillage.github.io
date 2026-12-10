@@ -80,10 +80,7 @@
   let currentIndex = 0;
 
   function getVisibleTriggers() {
-    return galleryItems
-      .filter((item) => !item.hidden)
-      .map((item) => item.querySelector(".gallery-trigger"))
-      .filter(Boolean);
+    return Array.from(document.querySelectorAll(".gallery-trigger"));
   }
 
   function renderLightbox(index) {
