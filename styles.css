@@ -48,6 +48,7 @@ body {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -437,6 +438,7 @@ button {
 
 .hero-photo-frame img {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
@@ -713,6 +715,7 @@ button {
 
 .space-photo-btn img {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   transition: transform 0.35s ease;
