@@ -11,7 +11,11 @@
     navFaq: "FAQ",
     navContact: "Contact",
     callBtn: "Call Us",
+    topContactLabel: "Owner Direct",
+    copyPhoneBtn: "Copy",
+    topBarAddr: "134-4 Munam-ro, Cheonan (5 min to Baekseok Side Gate)",
     mobileNavCall: "Call 010-4515-9624",
+    mobileNavCall2: "Call 010-6427-7765",
     heroEyebrow: "Anseo-dong, Cheonan · 5 Min to Baekseok Side Gate · International Students Welcome",
     heroTitle: '0 KRW Fee · Fully Furnished,<br /><span class="highlight">5 Min to Baekseok Univ. Side Gate</span>',
     heroDesc:
@@ -198,6 +202,7 @@
     stickySms: "SMS / Inquiry",
     toastAddrCopied: "Address copied to clipboard.",
     toastSmsCopied: "Inquiry message copied.",
+    toastPhoneCopied: "Phone number copied (010-4515-9624).",
   };
 
   // Capture original Korean strings from DOM on load
@@ -206,6 +211,7 @@
     smsMovePlaceholder: document.getElementById("move-in")?.placeholder || "예: 1학기 개강 전 / 2월 말",
     toastAddrCopied: "주소가 복사되었습니다.",
     toastSmsCopied: "문의 문구가 복사되었습니다.",
+    toastPhoneCopied: "연락처(010-4515-9624)가 복사되었습니다.",
   };
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -333,6 +339,15 @@
     if (e.key === "ArrowLeft") renderLightbox(currentIndex - 1);
     if (e.key === "ArrowRight") renderLightbox(currentIndex + 1);
   });
+
+  // ---------- Copy Phone ----------
+  const copyPhoneBtn = document.getElementById("copy-phone-btn");
+  if (copyPhoneBtn) {
+    copyPhoneBtn.addEventListener("click", () => {
+      const dict = currentLang === "en" ? EN : KO;
+      copyText("010-4515-9624", dict.toastPhoneCopied);
+    });
+  }
 
   // ---------- Copy Address ----------
   const copyAddressBtn = document.getElementById("copy-address-btn");
